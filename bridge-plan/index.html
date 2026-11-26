@@ -225,33 +225,70 @@ const PLAN = {
   /* ---------- 5. the messages ---------- */
   messages: {
     title: "Who gets *which message*",
-    intro: "Seven short notes in your voice. Change anything that doesn't sound like you. Each one is honest about being a pitch, or isn't one.",
+    intro: "Seven short notes in your voice, each in three versions. Pick the one that fits the day, and change anything that doesn't sound like you. Each one is honest about being a pitch, or isn't one.",
     copy: "Copy",
     copied: "Copied",
+    versionsLabel: "Pick a version",
+    ownMsg: "This person has a message of their own, so there is no choice here.",
     tracks: [
       { key: "ref", tab: "Referrers", who: "5 referrers, 4 partners", when: "Monday",
         why: "A thank-you, with no ask in it. The promo is a footnote.",
+        versions: [
+          { name: "Thanks and a gift", why: "Thanks, a free piece on you, and the promo as a footnote." },
+          { name: "Just thanks", why: "Only a thank-you. Nothing else is in it.", body: "Hey [Name]! No pitch today, just a thank you.\n\nI was going through my client list this week. 12 of my clients came from you. Thank you for trusting me with that.\n\nI don't say it enough, so I'm saying it now. Hope you're well." },
+          { name: "Thanks and a catch-up", why: "A thank-you, then a real question about their business to start a conversation.", body: "Hey [Name]! No pitch today, just a thank you.\n\n12 of my clients came from you. I wanted you to hear it from me, and say thank you.\n\nHow is business going on your end? What are you working on right now? I'd love to hear." }
+        ],
         body: "Hey Adam! No pitch today, just a thank you.\n\nI went through my client list this week. 12 of my clients came from you. I should have said this a long time ago: thank you.\n\nYour next banner refresh or thumbnail is on me. Just tell me when.\n\nAnd if anyone in your circle is fixing up their profile before the new year, I'm running a comeback promo until Dec 31. Everything is on this page: [link]",
         note: "The free piece for Adam is my suggestion. You choose the thank-you." },
       { key: "thumb", tab: "2026, banner only", who: "About 22 people", when: "Tuesday",
         why: "They own the banner. The thumbnail is the natural next piece, at a price they've already paid twice over.",
+        versions: [
+          { name: "Upfront pitch", why: "Says it's a pitch, then gives the price and the link." },
+          { name: "Question first", why: "No price and no link. Opens a conversation, and samples go out only if they say yes.", body: "Hey [Name]! Justin here. I made your LinkedIn banner back in [month].\n\nQuick question. Does the Featured section on your profile match the banner yet?\n\nI've started designing thumbnails for it, so the links look like one brand with the banner. If you'd like to see what that looks like, I can send a few samples.\n\nEither way, hope the year's been good to you." },
+          { name: "Short and light", why: "The shortest pitch. Good on a day when you're sending a lot.", body: "Hey [Name]! Justin here. I made your LinkedIn banner back in [month].\n\nQuick pitch, no pressure. I now design Featured thumbnails that match your banner, $48 each until Dec 31. Samples: [link]\n\nIf it's not for you, no worries. Hope the year's been good." }
+        ],
         body: "Hey [Name]! Justin here. I made your LinkedIn banner back in [month].\n\nI'll be upfront, this is a pitch, but a short one.\n\nI now design Featured thumbnails that match your banner, so the links on your profile look like one brand. They're $48 each until Dec 31.\n\nSamples and prices are here: [link]\n\nIf it's not for you, no worries at all. Hope the year's been good to you." },
       { key: "refer", tab: "2026, full set", who: "6 people", when: "Tuesday",
         why: "They already bought everything. Ask for an introduction, not an order.",
+        versions: [
+          { name: "Ask for an intro", why: "Asks them to introduce someone, and shows the work." },
+          { name: "Check in first", why: "Asks how the work is going for them, then a soft ask for an introduction.", body: "Hey [Name]! Hope things are going well since we did your banner and thumbnails.\n\nHow has it been working for you? I'd love to know what's been good and what you'd change.\n\nAnd if someone comes to mind who's fixing up their LinkedIn before the new year, I'm taking new banner clients until Dec 31. This page shows the work: [link]\n\nThank you again for trusting me with yours." },
+          { name: "Ask for a review", why: "Asks for a line or two in their own words. Nothing is used without their okay on the exact words.", body: "Hey [Name]! Hope things are going well since we did your banner and thumbnails.\n\nA favor to ask. If you're happy with how it turned out, would you write a line or two about working together? Whatever is true for you. Nothing goes on my page or in a post without your okay on the exact words.\n\nThank you for trusting me with your profile." }
+        ],
         body: "Hey [Name]! Hope things are going well since we did your banner and thumbnails.\n\nQuick ask. I'm taking new banner clients again until Dec 31, 5 a week. Do you know anyone who's fixing up their LinkedIn before the new year?\n\nIf someone comes to mind, this page shows the work and the prices: [link]\n\nNo pressure at all. And thank you again for trusting me with yours." },
       { key: "question", tab: "2025 clients", who: "About 60 this week", when: "Wed and Thu",
         why: "A real question opens better than a pitch. Their answer tells you what they need.",
+        versions: [
+          { name: "Question, then offer", why: "A question first, then the refresh offer with the price." },
+          { name: "Question only", why: "No price and no link. A yes costs you a few minutes, so use it on people with a clear offer.", body: "Hey [Name]! Justin here, I designed your LinkedIn banner in [month year].\n\nQuick question. Is what's on your banner still what you offer today?\n\nA lot of my clients have changed their offer since then. If yours has, I'm happy to tell you what I'd update. No strings.\n\nEither way, hope business has been good." },
+          { name: "Offer first", why: "Goes straight to the refresh offer. The shortest route to an order.", body: "Hey [Name]! Justin here, I designed your LinkedIn banner in [month year].\n\nI'll be upfront, this is a pitch. I'm doing banner refreshes at $98 until Dec 31, done in 48 hours. It's a good time if your offer has changed since then: [link]\n\nIf it's not for you, no worries. Hope business has been good." }
+        ],
         body: "Hey [Name]! Justin here, I designed your LinkedIn banner in [month year].\n\nQuick question. Is what's on your banner still what you offer today?\n\nA lot of my clients have changed their offer since then, and the banner still says the old thing. If yours needs an update, I'm doing refreshes at $98 until Dec 31, done in 48 hours: [link]\n\nEither way, hope business has been good." },
       { key: "changed", tab: "Banner changed", who: "Anyone you spot", when: "Any wave",
         why: "You open each profile for the first line anyway. If the banner isn't the one you made, send this instead of the other notes. Notice the new one, then offer the piece that's still missing.",
+        versions: [
+          { name: "Notice, then pitch", why: "Notices the new banner, then pitches the thumbnail with the price." },
+          { name: "Notice only", why: "Notices the new banner and stops there. Keeps the relationship warm.", body: "Hey [Name]! Justin here. I designed your LinkedIn banner back in [month year].\n\nI was on your profile and noticed the new banner. [One real thing you like about it.]\n\nNo pitch from me, just a hello. Hope the year's been good to you." },
+          { name: "Notice, then open door", why: "Notices it, then offers samples with no price and no link. They ask if they want them.", body: "Hey [Name]! Justin here. I designed your LinkedIn banner back in [month year].\n\nI was on your profile and noticed the new banner. [One real thing you like about it.]\n\nA small pitch, no pressure. If your Featured section doesn't match the new look yet, I design thumbnails that fit it. Say the word and I'll send a few samples.\n\nHope the year's been good to you." }
+        ],
         body: "Hey [Name]! Justin here. I designed your LinkedIn banner back in [month year].\n\nI was on your profile and noticed the new banner. [One real thing you like about it.]\n\nI'll be upfront, this next bit is a pitch, but a short one. If your Featured section doesn't match the new look yet, I design thumbnails that fit it. They're $48 each until Dec 31: [link]\n\nIf it's not for you, no worries at all. Hope the year's been good to you.",
         note: "Never ask why they changed it, and don't mention who made the new one. If you can't say something real about the new banner, cut that line." },
       { key: "funnel", tab: "Funnel note", who: "10 people", when: "Friday",
         why: "You show the thing instead of describing it. The sketch offer keeps it light.",
+        versions: [
+          { name: "Show my page", why: "Shows your own page, then offers a free sketch." },
+          { name: "Question first", why: "Asks how they sell today before showing anything. No link.", body: "Hey [Name]! Something different from me this time.\n\nHow do people book or buy from you right now? DMs, a link, a call?\n\nI just built my own order page. It shows my work, takes the order and makes the invoice. I'm starting to build them for a few clients' own offers, and you came to mind because [one real reason].\n\nHappy to show you mine if you're curious." },
+          { name: "Short and direct", why: "Your page and the sketch offer, in three lines.", body: "Hey [Name]! I'm starting to build order pages for people who sell their own work. Here's mine: [link]\n\nYou came to mind because [one real reason]. Want me to sketch what yours could look like? No cost, no commitment." }
+        ],
         body: "Hey [Name]! Something different from me this time.\n\nI just built my own order page. It shows my work, takes the order, makes the invoice and sends people to pay. Here it is: [link]\n\nI'm building these for a few clients next, for their own offers. You came to mind because [one real reason].\n\nWant me to sketch what yours could look like? No cost, no commitment.",
         note: "Only sketch for people who say yes. Three at a time, at most." },
       { key: "bridge", tab: "Bridge question", who: "Every delivery", when: "Every day",
         why: "The softest pitch you'll ever make. They've just used the thing you're offering.",
+        versions: [
+          { name: "One more thing", why: "Says the page is something you built, and that you'd build one for them." },
+          { name: "Ask for feedback", why: "Asks how ordering felt. Real feedback first, then the soft offer.", body: "One quick question. How was ordering from that page? Was anything confusing or slow?\n\nI built it myself, and I'm still learning what works. Your honest answer helps.\n\nAnd if you ever want one for your own offer, tell me and I'll show you what yours could look like." },
+          { name: "One line", why: "The lightest way to plant it. Just one line.", body: "By the way, the page you ordered from is one I built myself. If you ever want one for your own offer, just say the word." }
+        ],
         body: "One more thing. The page you ordered from is something I built myself. I'm starting to build those for clients too.\n\nIf you ever want one for your own offer, tell me and I'll show you what yours could look like." }
     ],
     /* the "Send to" row under the tabs. The names themselves live in people.config.js. */
@@ -777,6 +814,12 @@ html[data-theme="light"] .daybar em{color:#fff}
 .addrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .addrow input{flex:1 1 200px;min-width:0;min-height:44px;padding:8px 18px;border-radius:99px;border:1px solid var(--line2);background:var(--card2);color:var(--ink);font:400 16px/1.2 var(--sans)}
 .addrow input::placeholder{color:var(--mute)}
+.vers{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.vlabel{margin-right:4px;font-size:14px;color:var(--mute)}
+.vbtn{min-height:38px;padding:7px 16px;border-radius:99px;border:1px solid var(--line2);background:none;font:500 14.5px/1.2 var(--sans);color:var(--ink2);cursor:pointer}
+.vbtn:hover{border-color:var(--ink2)}
+.vbtn[aria-pressed="true"]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,transparent);color:var(--ink)}
+.vwhy{margin-top:-6px;max-width:56ch}
 .forwho{display:grid;gap:3px;font-size:15.5px;color:var(--ink)}
 .forwho b{font-weight:600}
 .forwho .fine{max-width:60ch}
@@ -1039,6 +1082,12 @@ footer p + p{margin-top:8px}
   if (!sent || typeof sent !== 'object' || Array.isArray(sent)) sent = {};
   if (!Array.isArray(seen)) seen = [];
   var chosen = {};                        /* track key -> { gi, pi }, the name picked on screen */
+  /* each message comes in three versions. The pick is remembered per message in this browser. A person with a message of their own keeps it. */
+  var ver = load('evo-bridge-ver-v1', {});
+  if (!ver || typeof ver !== 'object' || Array.isArray(ver)) ver = {};
+  function versionOf(t) { var n = t.versions ? t.versions.length : 0, i = +ver[t.key]; return n && i >= 0 && i < n ? Math.floor(i) : 0; }
+  function versionBody(t) { var v = t.versions && t.versions[versionOf(t)]; return (v && v.body) || t.body; }
+  function ownBody(sel) { return sel ? (sel.p.body || sel.g.body || '') : ''; }
   var MA = '\u0001', MZ = '\u0002';       /* wrap text that was filled in, so it can be shown in green */
   function groupsOf(key) {
     if (key === 'changed') return [{ label: MP.seenLabel, custom: true, people: seen }];
@@ -1055,9 +1104,9 @@ footer p + p{margin-top:8px}
   function sentKey(key, p) { return key + '|' + p.n; }
   function mark(v) { return MA + v + MZ; }
   function textFor(t, sel) {
-    var body = t.body;
+    var body = versionBody(t);
     if (sel) {
-      body = sel.p.body || sel.g.body || t.body;
+      body = ownBody(sel) || body;
       (sel.p.sub || []).forEach(function (s) { body = body.split(s[0]).join(mark(s[1])); });
       body = body.split('[Name]').join(mark(sel.p.f));
       var my = monthYear(sel.p);
@@ -1098,6 +1147,13 @@ footer p + p{margin-top:8px}
   /* repaint what changed without rebuilding the chips, so keyboard focus stays where it was */
   function paintPeople(key) {
     var t = trackOf(key), sel = resolve(key), c = countOf(key);
+    var vs = $('#vs-' + key), vw = $('#vw-' + key);
+    if (vs && vw) {
+      var own = !!ownBody(sel), at = versionOf(t);
+      vs.hidden = own;
+      $$('.vbtn[data-vt="' + key + '"]').forEach(function (b) { b.setAttribute('aria-pressed', +b.getAttribute('data-ver') === at ? 'true' : 'false'); });
+      vw.textContent = own ? P.messages.ownMsg : t.versions[at].why;
+    }
     $$('.chip[data-t="' + key + '"]').forEach(function (b) {
       var g = groupsOf(key)[+b.getAttribute('data-g')], p = g && g.people[+b.getAttribute('data-p')];
       b.setAttribute('aria-pressed', sel && sel.gi === +b.getAttribute('data-g') && sel.pi === +b.getAttribute('data-p') ? 'true' : 'false');
@@ -1278,7 +1334,9 @@ footer p + p{margin-top:8px}
       M.tracks.map(function (t) {
         return '<div class="msgpanel" role="tabpanel" id="msg-' + t.key + '" aria-labelledby="mtab-' + t.key + '" hidden>' + peopleBlock(t) +
           '<div class="msgside"><div class="tags"><span class="tag">' + esc(t.who) + '</span><span class="tag">' + esc(t.when) + '</span></div><p class="why">' + esc(t.why) + '</p>' + (t.note ? '<p class="fine">' + esc(t.note) + '</p>' : '') + '</div>' +
-          '<div class="bubblewrap"><p class="forwho dim" id="fw-' + t.key + '" aria-live="polite" hidden></p><div class="bubble" id="bub-' + t.key + '"></div>' +
+          '<div class="bubblewrap">' + (t.versions && t.versions.length > 1 ? '<div class="vers" id="vs-' + t.key + '" role="group" aria-label="' + esc(M.versionsLabel) + '"><span class="vlabel">' + esc(M.versionsLabel) + '</span>' + t.versions.map(function (v, i) {
+          return '<button type="button" class="vbtn" data-vt="' + t.key + '" data-ver="' + i + '" aria-pressed="false">' + esc(v.name) + '</button>';
+        }).join('') + '</div><p class="fine vwhy" id="vw-' + t.key + '"></p>' : '') + '<p class="forwho dim" id="fw-' + t.key + '" aria-live="polite" hidden></p><div class="bubble" id="bub-' + t.key + '"></div>' +
           '<div class="actions"><button type="button" class="pill sm copy" data-copy="' + t.key + '"><span>' + esc(M.copy) + '</span><span class="orb" aria-hidden="true">' + CHEV + '</span></button>' +
           '<button type="button" class="sbtn sentbtn" id="sb-' + t.key + '" data-sent="' + t.key + '" aria-pressed="false" hidden>' + esc(M.people.markSent) + '</button>' +
           '<button type="button" class="sbtn swapbtn" id="sw-' + t.key + '" data-swap="' + t.key + '" hidden>' + esc(M.people.swap) + '</button></div></div></div>';
@@ -1479,6 +1537,8 @@ footer p + p{margin-top:8px}
       if (at < 0) { seen.push({ n: w.p.n, f: w.p.f, mo: w.p.mo, yr: w.p.yr }); at = seen.length - 1; save('evo-bridge-seen-v1', seen); }
       chosen.changed = { gi: 0, pi: at }; drawChips('changed'); pickMsg('changed');
       var tab = $('#mtab-changed'); if (tab && tab.focus) tab.focus();
+    } else if (el.hasAttribute('data-ver')) {
+      key = el.getAttribute('data-vt'); ver[key] = +el.getAttribute('data-ver'); save('evo-bridge-ver-v1', ver); paintPeople(key);
     } else if (el.hasAttribute('data-clear')) {
       key = el.getAttribute('data-clear');
       if (el.getAttribute('data-sure') !== '1') {
