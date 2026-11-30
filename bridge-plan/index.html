@@ -14,30 +14,102 @@
    Words between *stars* show in the italic serif.
    ============================================================ */
 const PLAN = {
-  version: "Roadmap v2",
-  asOf: "Nov 26, 2026",
+  version: "Roadmap v3, the Year-End Promo",
+  asOf: "Nov 30, 2026",
   title: "Evo Bridge Plan",
-  weekLabel: "Nov 23 to 29, 2026",
+  weekLabel: "Nov 30 to Dec 6, 2026",
 
   hero: {
-    badge: "Roadmap v2, built from your Notion client history",
-    h1: "Banners pay for the bridge. *The funnel sells the funnel.*",
-    lede: "A 7-day plan aimed at $700 from Evo Banners on 4 hours a day. It also opens your first Evo Funnels conversations, without one cold pitch.",
-    primary: "See the 7 days",
-    ghost: "Why this plan",
-    left: { name: "Evo Banners", price: "$48 to $146", note: "Cash this week" },
-    right: { name: "Evo Funnels", price: "$797 founding spot", note: "Goal: first client by mid December" },
+    badge: "Roadmap v3, the Year-End Promo, Nov 30 to Dec 20",
+    h1: "The Year-End Promo. *Same offer, a sharper reason.*",
+    lede: "3 weeks of year-end prices, then the new ones, on 4 hours a day. Every message, post and page now says one thing your clients already feel in December: the new year is coming, and their profile should be ready for it.",
+    primary: "See this week",
+    ghost: "The campaign",
+    ghostHref: "#campaign",
+    left: { name: "Evo Banners", price: "$48 to $146", note: "Year-end promo, until Dec 20" },
+    right: { name: "Evo Funnels", price: "$797 founding spot", note: "Goal: first client by Dec 20" },
     hint: "Tap a day to open it."
   },
 
   /* what changed from the first roadmap */
   shift: {
-    title: "What changed from *version 1*",
+    title: "What changed from *version 2*",
     rows: [
-      ["Version 1", "Build the whole system first. Sell later."],
-      ["Version 2", "Sell this week with what's built. Let real orders finish the system."]
+      ["Version 2", "A 7-day sprint, sold as a comeback. The reason to buy was about you being back."],
+      ["Version 3", "A Year-End Promo that ends Sunday, Dec 20. Today's prices until then, $147 banners from Dec 21. The reason to buy is about their 2027."]
     ],
-    note: "Version 1 gave you the playbook. This one puts it to work, with cash first."
+    note: "Nothing was rebuilt. The waves, the messages, the content system and the bridge to Evo Funnels all stay. They just point at one idea now."
+  },
+
+  /* ---------- 0. the year-end campaign ---------- */
+  campaign: {
+    title: "The *Year-End Promo*",
+    intro: "One line, four phases and a calendar, built on your answers. The promo ends Sunday, Dec 20. From Dec 21 the new prices start, and orders stay open through the holidays.",
+    lineLabel: "The one line everything repeats",
+    line: "Start 2027 with a *profile that helps you sell.*",
+    keep: ["$98 banner, $48 thumbnail, $146 bundle", "Ends Sun Dec 20, New York time", "Then $147, $73 and $220", "48-hour delivery", "5 slots a week", "Service first, one CTA"],
+    phasesTitle: "Four phases, each with a gate",
+    phases: [
+      { n: "01", when: "Nov 30 to Dec 6", name: "Open", now: true,
+        text: "Announce it to the people who already trust you, and rename everything to year-end in one go.",
+        rows: [["Talk", "Thank-yous, then waves 1 to 3 and the funnel note"], ["Show", "Posts 002 and 003, and 001's numbers"], ["Site", "Year-end bar, the new line, Adam's code, on your go"]],
+        gate: "3 orders, or 10 real replies" },
+      { n: "02", when: "Dec 7 to 20", name: "Push",
+        text: "The promo's last two weeks. Proof and reviews do the selling, then one honest last call before it ends on Sunday.",
+        rows: [["Talk", "Wave 4, follow-ups, the last call on Dec 17 to maybes"], ["Show", "Posts 004 to 008, ending with the last call"], ["Site", "Real before and afters as okays come in"]],
+        gate: "8 orders in total by Dec 20" },
+      { n: "03", when: "Dec 21 to 31", name: "New prices",
+        text: "The new prices start on Dec 21, on their own. Orders stay open over Christmas. Deliver everything and ask happy clients for reviews.",
+        rows: [["Talk", "The bridge question and recommendation asks at every delivery"], ["Show", "Post 009, your year in banners"], ["Site", "$147, $73 and $220 switch on by themselves after Dec 20"]],
+        gate: "Every order delivered, 3 reviews asked for" },
+      { n: "04", when: "January 2027", name: "Repeat",
+        text: "December's work becomes proof, and Evo Funnels gets its first case study.",
+        rows: [["Talk", "Past clients who bought in December get the funnel note"], ["Show", "What December taught me, with real numbers"], ["Site", "New reviews and before and afters"]],
+        gate: "3 reviews with okay, first funnel case study" }
+    ],
+    calTitle: "December at a glance",
+    calNote: "Posts on Tuesdays and Thursdays, plus the last call on Friday the 18th. The promo ends before US buyers go quiet around Dec 22, and orders stay open after that at the new prices.",
+    calStart: [2026, 10, 30],
+    calDays: 35,
+    today: "11-30",
+    cal: {
+      "11-30": [["m", "Thank-yous, 9 people"], ["r", "Rename to year-end"]],
+      "12-1": [["p", "Post 002"], ["m", "Wave 1, 2026"], ["r", "001 numbers"]],
+      "12-2": [["m", "Wave 2, late 2025"]],
+      "12-3": [["p", "Post 003"], ["m", "Wave 3, early 2025"]],
+      "12-4": [["m", "Funnel note, 10"], ["m", "Follow-ups"]],
+      "12-5": [["r", "Buffer"]],
+      "12-6": [["r", "Rest, church"]],
+      "12-7": [["m", "Wave 4, 2024"]],
+      "12-8": [["p", "Post 004"], ["m", "Wave 4 cont."]],
+      "12-9": [["m", "Follow-ups"]],
+      "12-10": [["p", "Post 005"]],
+      "12-11": [["r", "Week review"]],
+      "12-13": [["r", "Rest, church"]],
+      "12-15": [["p", "Post 006"]],
+      "12-17": [["p", "Post 007"], ["m", "Last call, maybes only"]],
+      "12-18": [["p", "Post 008, last call"]],
+      "12-20": [["k", "Promo ends 11:59pm New York"]],
+      "12-21": [["k", "New prices start"]],
+      "12-22": [["p", "Post 009"]],
+      "12-23": [["r", "Deliveries"]],
+      "12-25": [["r", "Christmas, orders open"]],
+      "12-29": [["r", "Deliveries"]],
+      "12-31": [["r", "Year closes"]],
+      "1-2": [["r", "Plan January"]]
+    },
+    keyDays: ["11-30", "12-20", "12-21"],
+    offDays: [],
+    legend: [["m", "DMs"], ["p", "Post"], ["k", "Deadline"], ["r", "Admin or rest"]],
+    todayWord: "today",
+    assetsTitle: "Same assets, one idea",
+    assets: [
+      { n: "Evo Banners site", d: "A year-end bar that ends Dec 20, the new line under the headline, a pricing note, new prices that switch on by themselves on Dec 21, Adam's $1 code, and source tags on every link. Ships as round 95.", s: "Live, needs your go", c: "hot" },
+      { n: "This plan", d: "The page you're reading. Live on GitHub Pages only after your go.", s: "Live, needs your go", c: "hot" },
+      { n: "DM messages", d: "Year-end wording and the Dec 20 date in every message, Adam's $1 thank-you, and the new last call.", s: "Ready tonight", c: "ok" },
+      { n: "Posts 002 to 009", d: "Planned around the year-end idea. Teach posts stay pitch-free. Comment 2 says \"before the new year\".", s: "Starts Tue Dec 1", c: "" }
+    ],
+    assumed: "Built on your answers. Two things are my reading, so check them: \"third week of December\" became Sunday, Dec 20 at 11:59pm New York time, and half of $147 became $73, rounded down like your $48 is today."
   },
 
   /* ---------- 1. the numbers ---------- */
@@ -61,8 +133,8 @@ const PLAN = {
         text: "Only 6 client records are tagged with Featured thumbnails. Those 6 paid $227 on average, against about $100 for a banner alone. 165 clients have a banner and nothing to match it.",
         move: "Offer the $48 thumbnail to people who already own the banner." },
       { big: "$2,472", head: "December is your best month on record",
-        text: "December 2025 brought 11 clients. One order was $968, and it was still your best month without it. Your promo ends Dec 31, right when your clients already buy.",
-        move: "Start the push now, so December compounds." },
+        text: "December 2025 brought 11 clients. One order was $968, and it was still your best month without it. The Year-End Promo ends Dec 20, right when your clients already buy and before the US goes quiet for the holidays.",
+        move: "Push hardest in the first three weeks." },
       { big: "$98", head: "The last 3 months brought in one order",
         text: "In your Notion, September, October and November so far add up to $98. Cold outreach has stopped feeding the business. The fix is the people who already trust you, and it costs nothing.",
         move: "Go warm first. Cold comes back later, with content behind it." }
@@ -85,36 +157,37 @@ const PLAN = {
     loopCenter: ["The", "loop"],
     branch: ["The bridge question", "A funnel conversation", "A founding client, $797"],
     branchNote: "Every delivery opens this side door.",
-    notTitle: "Not this week",
+    notTitle: "Not this month",
     not: ["Cold outreach to strangers", "New tools or subscriptions", "An Evo Funnels sales page", "Posting every day", "Ads"],
-    notNote: "Each of these is fine later. This week they would only split 20 hours."
+    notNote: "Each of these is fine in 2027. This month they would only split your 20 hours a week."
   },
 
   /* ---------- 3. the math ---------- */
   math: {
-    title: "The $700 *math*",
-    line: "5 orders at about $146 each.",
-    slots: 5,
-    slotLabel: "Order slot",
+    title: "The December *math*",
+    line: "The target is 10 orders at about $146. Each box fills as an order comes in.",
+    slots: 10,
+    slotLabel: "Order",
+    mixTitle: "Three levels",
     mixes: [
-      ["5 bundles (banner and booking thumbnail)", "$730"],
-      ["3 bundles and 3 banners", "$732"],
-      ["2 bundles, 2 banners and 5 single thumbnails", "$728"]
+      ["Floor: 5 orders, the old one-week goal spread over the month", "$730"],
+      ["Target: 10 orders, two a week", "$1,460"],
+      ["Stretch: beat December 2025. Every order after Dec 20 is worth $220 as a bundle.", "$2,472+"]
     ],
     needTitle: "What has to be true",
     need: [
-      ["About 100", "personal messages to past clients, referrers and partners"],
-      ["3", "posts, built from work you've already done"],
-      ["1 in 20", "says yes. That's all the plan needs."]
+      ["About 170", "warm messages to past clients, referrers and partners, mostly by Dec 11"],
+      ["8", "posts, 002 to 009, twice a week"],
+      ["1 in 17", "says yes. That's the target."]
     ],
     honestTitle: "The honest part",
     honest: [
-      "$700 in one week is more than any month you've had since February. Treat $300 (3 orders) as the floor and $700 as the stretch.",
-      "I can't promise the 1 in 20. By Wednesday night you'll know your real rate, and the plan has a switch if it's low.",
-      "PayPal keeps roughly 4.4% plus a small fixed fee on payments from abroad. $730 in orders lands near $695 before you convert to pesos. Check PayPal's fee page for your exact rate."
+      "December 2025 was your best month: $2,472 from 11 clients. September to mid November this year brought $98. So these are planning numbers, not promises.",
+      "By Wednesday night you'll know your real reply rate, and the plan has a switch if it's low.",
+      "PayPal keeps roughly 4.4% plus a small fixed fee on payments from abroad. Check PayPal's fee page for your exact rate."
     ],
     capTitle: "5 slots a week",
-    cap: "20 hours can't deliver more than about 5 orders at 48 hours each. Say so on the page and in your messages. It's true, it protects your delivery promise, and it gives people a real reason to order now."
+    cap: "20 hours can't deliver more than about 5 orders a week at 48 hours each. That makes about 20 orders the most December can hold. Say it on the page and in messages. It's true, and it gives people a real reason to order early."
   },
 
   /* ---------- 4. the week ---------- */
@@ -124,30 +197,30 @@ const PLAN = {
     order: "Short on time? Protect them in this order: replies, deliveries, new messages, posts.",
     saveNote: "Ticks save in this browser.",
     days: [
-      { key: "mon", d: "Mon", date: "Nov 23", name: "Open the doors", node: "Go live",
-        goal: "The funnel is live and the first warm messages are out.",
+      { key: "mon", d: "Mon", date: "Nov 30", name: "Open the year-end promo", node: "Open",
+        goal: "Everyone who sends you clients has heard from you, and the year-end wording is ready everywhere.",
         blocks: [
-          { k: "make", label: "Make", min: 135, tasks: [
-            "Send Claude your LinkedIn profile link, 3 before and after pairs, and 6 reviews with names",
-            "Check the final pages with Claude, then go live on Netlify. Claude does the deploy with you.",
-            "Turn on order emails for both forms. Place one real test order from your phone.",
-            "Add the funnel link to your LinkedIn Featured section and your About" ] },
-          { k: "talk", label: "Talk", min: 75, tasks: [
-            "Thank Adam Knorr. 12 of your clients came from him.",
+          { k: "talk", label: "Talk", min: 90, tasks: [
+            "Thank Adam Knorr. 12 of your clients came from him. Send it once his $1 code works, or send the Just thanks version today.",
             "Thank Matt Mosich, Shane Elwart, Jack Brouke and Daniel Jacobs. Check in with your 4 banner partners.",
-            "Ask 6 to 8 clients for their okay to show their before and after. Start with the ones who wrote you a recommendation." ] },
+            "Ask 6 to 8 clients for their okay to show their before and after. Posts 003 and 007 need them." ] },
+          { k: "make", label: "Make", min: 90, tasks: [
+            "Pick the final one line at the bottom of this page",
+            "Send Claude the round 94 site zip, so the year-end changes and Adam's code can go in as round 95",
+            "Check the site and plan previews, then say go" ] },
           { k: "show", label: "Show", min: 30, tasks: [
-            "Pick the 3 before and afters for tomorrow's post",
-            "Build your carousel template once: cover, before, after, offer" ] }
+            "15 minutes of comments on post 001",
+            "Pick the hook for post 002" ] }
         ],
-        done: "The link opens on your phone, a test order reaches your inbox, and Adam has heard from you.",
-        claude: "Claude builds today: the consent tick box, the source tag, the 5-slot line, and the fix for the email promise." },
+        done: "Adam and the other referrers have heard from you, and your messages say year-end, not comeback.",
+        claude: "Claude builds today: year-end wording in every message, site round 95, and the words for post 002." },
 
-      { key: "tue", d: "Tue", date: "Nov 24", name: "Wave 1: this year's clients", node: "Wave 1",
-        goal: "Your first post is up and your 2026 clients have heard from you.",
+      { key: "tue", d: "Tue", date: "Dec 1", name: "Wave 1: this year's clients", node: "Wave 1",
+        goal: "Post 002 is up and your 2026 clients have heard about the year-end promo.",
         blocks: [
           { k: "show", label: "Show", min: 45, tasks: [
-            "Post 1, the comeback post: a before and after carousel, the promo and the link",
+            "Post 002: \"Is your banner still selling last year's offer?\"",
+            "Log post 001's 48-hour numbers in Notion",
             "Stay 15 minutes. Answer comments, then comment on 5 posts from past clients." ] },
           { k: "talk", label: "Talk", min: 75, tasks: [
             "Message your 2026 clients, about 28 people. Banner-only clients get the thumbnail note.",
@@ -155,43 +228,42 @@ const PLAN = {
             "Log every send in Notion as you go" ] },
           { k: "make", label: "Make", min: 120, tasks: [
             "Deliver any order that came in",
-            "No orders yet? Design tomorrow's teaching carousel." ] }
+            "No orders yet? Build post 003." ] }
         ],
-        done: "Post 1 is live and your 2026 clients have all been messaged." },
+        done: "Post 002 is live and your 2026 clients have all been messaged." },
 
-      { key: "wed", d: "Wed", date: "Nov 25", name: "Wave 2: late 2025", node: "Wave 2",
-        goal: "Second post up, second wave out, and you know your real reply rate.",
+      { key: "wed", d: "Wed", date: "Dec 2", name: "Wave 2: late 2025", node: "Wave 2",
+        goal: "Second wave out, and you know your real reply rate.",
         blocks: [
-          { k: "talk", label: "Talk", min: 75, tasks: [
+          { k: "talk", label: "Talk", min: 90, tasks: [
             "Replies first, always",
             "Message 30 clients from July to December 2025 with the question opener",
             "Count your replies tonight. Fewer than 6 from your first 60 messages? Flip the switch below." ] },
-          { k: "show", label: "Show", min: 45, tasks: [
-            "Post 2, the teaching carousel: what a banner has to say in seconds",
-            "15 minutes of comments" ] },
+          { k: "show", label: "Show", min: 30, tasks: [
+            "15 minutes of comments on post 002" ] },
           { k: "make", label: "Make", min: 120, tasks: [
             "Deliveries",
             "Ask each delivered client the bridge question" ] }
         ],
-        done: "Post 2 is live, 30 more messages are sent, and every reply has an answer.",
+        done: "30 more messages are sent, and every reply has an answer.",
         claude: "The switch: if replies are under 1 in 10, every message left this week opens with the question and drops the pitch." },
 
-      { key: "thu", d: "Thu", date: "Nov 26", name: "Wave 3: the rest of 2025", node: "Wave 3",
+      { key: "thu", d: "Thu", date: "Dec 3", name: "Wave 3: the rest of 2025", node: "Wave 3",
         goal: "About 100 warm messages are out. From here it's replies and delivery.",
         blocks: [
           { k: "talk", label: "Talk", min: 75, tasks: [
             "Replies first",
             "Message 30 more: the last 7 from late 2025, then 23 from early 2025" ] },
           { k: "show", label: "Show", min: 45, tasks: [
-            "Post 3, the testimonial post: a client's words next to their banner",
+            "Post 003: 3 banners I designed this year, before and after. Only the ones with an okay.",
             "15 minutes of comments" ] },
           { k: "make", label: "Make", min: 120, tasks: [
             "Deliveries",
             "Ask each happy client for a LinkedIn recommendation" ] }
         ],
-        done: "Post 3 is live and the week's messages are all sent." },
+        done: "Post 003 is live and waves 1 to 3 are all sent." },
 
-      { key: "fri", d: "Fri", date: "Nov 27", name: "Follow up, then plant the seeds", node: "Seeds",
+      { key: "fri", d: "Fri", date: "Dec 4", name: "Follow up, then plant the seeds", node: "Seeds",
         goal: "Loose ends closed, funnel conversations opened, next week planned.",
         blocks: [
           { k: "talk", label: "Talk", min: 90, tasks: [
@@ -199,14 +271,13 @@ const PLAN = {
             "One follow-up to Tuesday's quiet ones. One, never two.",
             "Send the funnel note to 10 past clients from the shortlist" ] },
           { k: "make", label: "Make", min: 90, tasks: [ "Deliveries" ] },
-          { k: "show", label: "Show", min: 30, tasks: [
-            "Post 4, optional: the build log. You built a page that takes your orders." ] },
-          { k: "review", label: "Review", min: 30, tasks: [
-            "Friday review with Claude: the 5 numbers, what worked, next week's 5 days" ] }
+          { k: "review", label: "Review", min: 60, tasks: [
+            "Friday review with Claude: the 5 numbers, what worked, the Push phase's first week",
+            "Pick the hooks for posts 004 and 005" ] }
         ],
         done: "The scoreboard is filled in and next week is sketched." },
 
-      { key: "sat", d: "Sat", date: "Nov 28", name: "Buffer", node: "",
+      { key: "sat", d: "Sat", date: "Dec 5", name: "Buffer", node: "",
         goal: "Off by default.",
         blocks: [
           { k: "make", label: "Only if needed", min: 0, tasks: [
@@ -215,17 +286,17 @@ const PLAN = {
         ],
         done: "Nothing is overdue." },
 
-      { key: "sun", d: "Sun", date: "Nov 29", name: "Rest", node: "",
+      { key: "sun", d: "Sun", date: "Dec 6", name: "Rest", node: "",
         goal: "No work today.",
         blocks: [],
-        done: "The plan is built on 20 hours, Monday to Friday. Sunday isn't part of it." }
+        done: "The plan is built on 20 hours, Monday to Friday. Sunday is for church and rest." }
     ]
   },
 
   /* ---------- 5. the messages ---------- */
   messages: {
     title: "Who gets *which message*",
-    intro: "Seven short notes in your voice, each in three versions. Pick the one that fits the day, and change anything that doesn't sound like you. Each one is honest about being a pitch, or isn't one.",
+    intro: "Eight short notes in your voice, each in three versions, now with the year-end wording. Pick the one that fits the day, and change anything that doesn't sound like you. Each one is honest about being a pitch, or isn't one.",
     copy: "Copy",
     copied: "Copied",
     versionsLabel: "Pick a version",
@@ -238,32 +309,32 @@ const PLAN = {
           { name: "Just thanks", why: "Only a thank-you. Nothing else is in it.", body: "Hey [Name]! No pitch today, just a thank you.\n\nI was going through my client list this week. 12 of my clients came from you. Thank you for trusting me with that.\n\nI don't say it enough, so I'm saying it now. Hope you're well." },
           { name: "Thanks and a catch-up", why: "A thank-you, then a real question about their business to start a conversation.", body: "Hey [Name]! No pitch today, just a thank you.\n\n12 of my clients came from you. I wanted you to hear it from me, and say thank you.\n\nHow is business going on your end? What are you working on right now? I'd love to hear." }
         ],
-        body: "Hey Adam! No pitch today, just a thank you.\n\nI went through my client list this week. 12 of my clients came from you. I should have said this a long time ago: thank you.\n\nYour next banner refresh or thumbnail is on me. Just tell me when.\n\nAnd if anyone in your circle is fixing up their profile before the new year, I'm running a comeback promo until Dec 31. Everything is on this page: [link]",
-        note: "The free piece for Adam is my suggestion. You choose the thank-you." },
+        body: "Hey Adam! No pitch today, just a thank you.\n\nI went through my client list this week. 12 of my clients came from you. I should have said this a long time ago: thank you.\n\nYour next banner update is $1. Use the code THANKYOUADAM on my new order page, and you'll be one of the first to try it.\n\nAnd if anyone in your circle is fixing up their profile before the new year, I'm running a year-end promo until Dec 20. Everything is on this page: evo-banners.netlify.app",
+        note: "The $1 code only works once site round 95 is live. Until then, send Adam the Just thanks version, or wait a day. The other referrers get a warm line in place of the code." },
       { key: "thumb", tab: "2026, banner only", who: "About 22 people", when: "Tuesday",
         why: "They own the banner. The thumbnail is the natural next piece, at a price they've already paid twice over.",
         versions: [
           { name: "Upfront pitch", why: "Says it's a pitch, then gives the price and the link." },
           { name: "Question first", why: "No price and no link. Opens a conversation, and samples go out only if they say yes.", body: "Hey [Name]! Justin here. I made your LinkedIn banner back in [month].\n\nQuick question. Does the Featured section on your profile match the banner yet?\n\nI've started designing thumbnails for it, so the links look like one brand with the banner. If you'd like to see what that looks like, I can send a few samples.\n\nEither way, hope the year's been good to you." },
-          { name: "Short and light", why: "The shortest pitch. Good on a day when you're sending a lot.", body: "Hey [Name]! Justin here. I made your LinkedIn banner back in [month].\n\nQuick pitch, no pressure. I now design Featured thumbnails that match your banner, $48 each until Dec 31. Samples: [link]\n\nIf it's not for you, no worries. Hope the year's been good." }
+          { name: "Short and light", why: "The shortest pitch. Good on a day when you're sending a lot.", body: "Hey [Name]! Justin here. I made your LinkedIn banner back in [month].\n\nQuick pitch, no pressure. I now design Featured thumbnails that match your banner, $48 each in my year-end promo, until Dec 20. Samples: evo-banners.netlify.app\n\nIf it's not for you, no worries. Hope the year's been good." }
         ],
-        body: "Hey [Name]! Justin here. I made your LinkedIn banner back in [month].\n\nI'll be upfront, this is a pitch, but a short one.\n\nI now design Featured thumbnails that match your banner, so the links on your profile look like one brand. They're $48 each until Dec 31.\n\nSamples and prices are here: [link]\n\nIf it's not for you, no worries at all. Hope the year's been good to you." },
+        body: "Hey [Name]! Justin here. I made your LinkedIn banner back in [month].\n\nI'll be upfront, this is a pitch, but a short one.\n\nI now design Featured thumbnails that match your banner, so the links on your profile look like one brand. They're $48 each in my year-end promo, until Dec 20. A nice way to start 2027 with a profile that looks like one brand.\n\nSamples and prices are here: evo-banners.netlify.app\n\nIf it's not for you, no worries at all. Hope the year's been good to you." },
       { key: "refer", tab: "2026, full set", who: "6 people", when: "Tuesday",
         why: "They already bought everything. Ask for an introduction, not an order.",
         versions: [
           { name: "Ask for an intro", why: "Asks them to introduce someone, and shows the work." },
-          { name: "Check in first", why: "Asks how the work is going for them, then a soft ask for an introduction.", body: "Hey [Name]! Hope things are going well since we did your banner and thumbnails.\n\nHow has it been working for you? I'd love to know what's been good and what you'd change.\n\nAnd if someone comes to mind who's fixing up their LinkedIn before the new year, I'm taking new banner clients until Dec 31. This page shows the work: [link]\n\nThank you again for trusting me with yours." },
+          { name: "Check in first", why: "Asks how the work is going for them, then a soft ask for an introduction.", body: "Hey [Name]! Hope things are going well since we did your banner and thumbnails.\n\nHow has it been working for you? I'd love to know what's been good and what you'd change.\n\nAnd if someone comes to mind who's fixing up their LinkedIn before the new year, I'm taking year-end banner clients until Dec 20. This page shows the work: evo-banners.netlify.app\n\nThank you again for trusting me with yours." },
           { name: "Ask for a review", why: "Asks for a line or two in their own words. Nothing is used without their okay on the exact words.", body: "Hey [Name]! Hope things are going well since we did your banner and thumbnails.\n\nA favor to ask. If you're happy with how it turned out, would you write a line or two about working together? Whatever is true for you. Nothing goes on my page or in a post without your okay on the exact words.\n\nThank you for trusting me with your profile." }
         ],
-        body: "Hey [Name]! Hope things are going well since we did your banner and thumbnails.\n\nQuick ask. I'm taking new banner clients again until Dec 31, 5 a week. Do you know anyone who's fixing up their LinkedIn before the new year?\n\nIf someone comes to mind, this page shows the work and the prices: [link]\n\nNo pressure at all. And thank you again for trusting me with yours." },
+        body: "Hey [Name]! Hope things are going well since we did your banner and thumbnails.\n\nQuick ask. I'm taking 5 banner clients a week until Dec 20, for anyone who wants a fresh profile going into 2027. Do you know anyone who's fixing up their LinkedIn before the new year?\n\nIf someone comes to mind, this page shows the work and the prices: evo-banners.netlify.app\n\nNo pressure at all. And thank you again for trusting me with yours." },
       { key: "question", tab: "2025 clients", who: "About 60 this week", when: "Wed and Thu",
         why: "A real question opens better than a pitch. Their answer tells you what they need.",
         versions: [
           { name: "Question, then offer", why: "A question first, then the refresh offer with the price." },
           { name: "Question only", why: "No price and no link. A yes costs you a few minutes, so use it on people with a clear offer.", body: "Hey [Name]! Justin here, I designed your LinkedIn banner in [month year].\n\nQuick question. Is what's on your banner still what you offer today?\n\nA lot of my clients have changed their offer since then. If yours has, I'm happy to tell you what I'd update. No strings.\n\nEither way, hope business has been good." },
-          { name: "Offer first", why: "Goes straight to the refresh offer. The shortest route to an order.", body: "Hey [Name]! Justin here, I designed your LinkedIn banner in [month year].\n\nI'll be upfront, this is a pitch. I'm doing banner refreshes at $98 until Dec 31, done in 48 hours. It's a good time if your offer has changed since then: [link]\n\nIf it's not for you, no worries. Hope business has been good." }
+          { name: "Offer first", why: "Goes straight to the refresh offer. The shortest route to an order.", body: "Hey [Name]! Justin here, I designed your LinkedIn banner in [month year].\n\nI'll be upfront, this is a pitch. I'm doing year-end banner refreshes at $98 until Dec 20, done in 48 hours. A good time if your offer has changed this year and you want 2027 to start right: evo-banners.netlify.app\n\nIf it's not for you, no worries. Hope business has been good." }
         ],
-        body: "Hey [Name]! Justin here, I designed your LinkedIn banner in [month year].\n\nQuick question. Is what's on your banner still what you offer today?\n\nA lot of my clients have changed their offer since then, and the banner still says the old thing. If yours needs an update, I'm doing refreshes at $98 until Dec 31, done in 48 hours: [link]\n\nEither way, hope business has been good." },
+        body: "Hey [Name]! Justin here, I designed your LinkedIn banner in [month year].\n\nQuick question. Is what's on your banner still what you offer today?\n\nA lot of my clients have changed their offer since then, and the banner still says the old thing. If yours needs an update before the new year, I'm doing year-end refreshes at $98 until Dec 20, done in 48 hours: evo-banners.netlify.app\n\nEither way, hope business has been good." },
       { key: "changed", tab: "Banner changed", who: "Anyone you spot", when: "Any wave",
         why: "You open each profile for the first line anyway. If the banner isn't the one you made, send this instead of the other notes. Notice the new one, then offer the piece that's still missing.",
         versions: [
@@ -271,16 +342,25 @@ const PLAN = {
           { name: "Notice only", why: "Notices the new banner and stops there. Keeps the relationship warm.", body: "Hey [Name]! Justin here. I designed your LinkedIn banner back in [month year].\n\nI was on your profile and noticed the new banner. [One real thing you like about it.]\n\nNo pitch from me, just a hello. Hope the year's been good to you." },
           { name: "Notice, then open door", why: "Notices it, then offers samples with no price and no link. They ask if they want them.", body: "Hey [Name]! Justin here. I designed your LinkedIn banner back in [month year].\n\nI was on your profile and noticed the new banner. [One real thing you like about it.]\n\nA small pitch, no pressure. If your Featured section doesn't match the new look yet, I design thumbnails that fit it. Say the word and I'll send a few samples.\n\nHope the year's been good to you." }
         ],
-        body: "Hey [Name]! Justin here. I designed your LinkedIn banner back in [month year].\n\nI was on your profile and noticed the new banner. [One real thing you like about it.]\n\nI'll be upfront, this next bit is a pitch, but a short one. If your Featured section doesn't match the new look yet, I design thumbnails that fit it. They're $48 each until Dec 31: [link]\n\nIf it's not for you, no worries at all. Hope the year's been good to you.",
+        body: "Hey [Name]! Justin here. I designed your LinkedIn banner back in [month year].\n\nI was on your profile and noticed the new banner. [One real thing you like about it.]\n\nI'll be upfront, this next bit is a pitch, but a short one. If your Featured section doesn't match the new look yet, I design thumbnails that fit it. They're $48 each in my year-end promo, until Dec 20: evo-banners.netlify.app\n\nIf it's not for you, no worries at all. Hope the year's been good to you.",
         note: "Never ask why they changed it, and don't mention who made the new one. If you can't say something real about the new banner, cut that line." },
+      { key: "lastcall", tab: "Last call", who: "Only people who said maybe", when: "Thu Dec 17",
+        why: "The one honest reminder before the promo ends. It counts as their one follow-up, so nobody hears from you twice, and nobody who said no hears it at all.",
+        versions: [
+          { name: "Last note", why: "Says the promo ends Sunday, what the price becomes, and that you still have room." },
+          { name: "Short and light", why: "Two lines. Good when the first chat was short.", body: "Hey [Name]! Quick heads-up, the year-end prices end this Sunday, Dec 20. After that the banner goes to $147.\n\nHere's the page if it helps: evo-banners.netlify.app. Happy holidays either way." },
+          { name: "Just a wish", why: "No pitch at all. For after Dec 20, to close the year warmly.", body: "Hey [Name]! No pitch, just wanted to say happy new year.\n\nThanks for the chat earlier this month. Hope 2027 is a big one for you, and if your profile ever needs a hand, you know where I am." }
+        ],
+        body: "Hey [Name]! Last note from me on this, promise.\n\nThe year-end prices end this Sunday, Dec 20. After that the banner goes to $147. If you'd like yours ready for 2027, I still have room this week: evo-banners.netlify.app\n\nEither way, happy holidays. Thanks for the chat.",
+        note: "\"I still have room\" only goes out if it's true. Never send this to someone who said no." },
       { key: "funnel", tab: "Funnel note", who: "10 people", when: "Friday",
         why: "You show the thing instead of describing it. The sketch offer keeps it light.",
         versions: [
           { name: "Show my page", why: "Shows your own page, then offers a free sketch." },
           { name: "Question first", why: "Asks how they sell today before showing anything. No link.", body: "Hey [Name]! Something different from me this time.\n\nHow do people book or buy from you right now? DMs, a link, a call?\n\nI just built my own order page. It shows my work, takes the order and makes the invoice. I'm starting to build them for a few clients' own offers, and you came to mind because [one real reason].\n\nHappy to show you mine if you're curious." },
-          { name: "Short and direct", why: "Your page and the sketch offer, in three lines.", body: "Hey [Name]! I'm starting to build order pages for people who sell their own work. Here's mine: [link]\n\nYou came to mind because [one real reason]. Want me to sketch what yours could look like? No cost, no commitment." }
+          { name: "Short and direct", why: "Your page and the sketch offer, in three lines.", body: "Hey [Name]! I'm starting to build order pages for people who sell their own work. Here's mine: evo-banners.netlify.app\n\nYou came to mind because [one real reason]. Want me to sketch what yours could look like? No cost, no commitment." }
         ],
-        body: "Hey [Name]! Something different from me this time.\n\nI just built my own order page. It shows my work, takes the order, makes the invoice and sends people to pay. Here it is: [link]\n\nI'm building these for a few clients next, for their own offers. You came to mind because [one real reason].\n\nWant me to sketch what yours could look like? No cost, no commitment.",
+        body: "Hey [Name]! Something different from me this time.\n\nI just built my own order page. It shows my work, takes the order, makes the invoice and sends people to pay. Here it is: evo-banners.netlify.app\n\nI'm building these for a few clients next, for their own offers. You came to mind because [one real reason].\n\nWant me to sketch what yours could look like? No cost, no commitment.",
         note: "Only sketch for people who say yes. Three at a time, at most." },
       { key: "bridge", tab: "Bridge question", who: "Every delivery", when: "Every day",
         why: "The softest pitch you'll ever make. They've just used the thing you're offering.",
@@ -316,7 +396,7 @@ const PLAN = {
     signalsTitle: "Reading the reply",
     signals: [
       { c: "go", name: "Green", says: "\"Let's do it.\" \"What's the process?\" \"How do I pay?\"", do: "Send the funnel link. The page takes it from there." },
-      { c: "wait", name: "Yellow", says: "\"How much?\" \"Let me think.\" \"Maybe next month.\"", do: "Answer in one line. Mention Dec 31 once. Set a reminder in Notion." },
+      { c: "wait", name: "Yellow", says: "\"How much?\" \"Let me think.\" \"Maybe next month.\"", do: "Answer in one line. Mention Dec 20 once. Set a Notion reminder for the Dec 17 last call." },
       { c: "stop", name: "Red", says: "\"Not now.\" Or silence after one follow-up.", do: "Thank them and stop. No second follow-up." }
     ],
     rulesTitle: "Five rules",
@@ -333,26 +413,25 @@ const PLAN = {
   /* ---------- 6. content ---------- */
   content: {
     title: "You don't need ideas. *You need a queue.*",
-    intro: "You said you don't know where to start. Start with work you've already finished: 182 projects and 51 recommendations. That's more than a year of posts, and none of it has to be invented.",
+    intro: "Post 001 is live. The next 8 run on the year-end idea, twice a week, so every post builds toward Dec 20. They come from work you've already finished, so none of it has to be invented.",
     ruleTitle: "Every order makes two posts",
     rule: [
       ["At delivery", "The before and after"],
       ["A week later", "The client's review"]
     ],
-    rhythmTitle: "The weekly rhythm",
+    rhythmTitle: "The December rhythm",
     rhythm: [
-      { d: "Tue", k: "Proof", t: "A before and after carousel" },
-      { d: "Wed", k: "Teach", t: "One banner or profile lesson, as a carousel" },
-      { d: "Thu", k: "Trust", t: "A client's words next to their banner" },
-      { d: "Fri", k: "Build log", t: "Optional. What you're building, and what you learned." }
+      { d: "Tue", k: "Teach", t: "One banner or profile lesson, as a carousel. No pitch in the caption." },
+      { d: "Thu", k: "Proof or Trust", t: "A before and after, or a client's words. The offer sits on the last slide." },
+      { d: "Every post", k: "Comment 2", t: "If you'd like a hand with yours before the new year, I'd be glad to help. Plus the link." }
     ],
     routineTitle: "The 20-minute routine",
     routine: [
-      "Pick the next item in the queue",
-      "Give Claude the raw material: the images, the client's words, one line on what changed",
-      "Drop the words into your carousel template",
+      "Say \"start Evo Content\" in the content chat and give the idea",
+      "Pick one of 3 hooks, then approve the slide words",
+      "Pin comments on the preview until it's right",
       "Post around 9 to 10pm your time. That's morning in New York.",
-      "Stay 15 minutes for comments"
+      "Stay 15 minutes for comments. Log the numbers 48 hours later."
     ],
     factsTitle: "What the data says, as of 2026",
     facts: [
@@ -361,16 +440,16 @@ const PLAN = {
       { t: "Put the link in the post, with your own visual", d: "Across 865,980 posts, links cost about 11% of impressions. Posts where the link preview was the only visual lost 35%. The first-comment trick made no real difference.", s: "MagicPost, via ContentIn", u: "https://contentin.io/blog/should-you-put-links-in-linkedin-posts/" }
     ],
     factsNote: "These are averages from other people's accounts. Your own first 8 posts will tell you more.",
-    queueTitle: "Your first 8 posts",
+    queueTitle: "Posts 002 to 009",
     queue: [
-      { w: "Week 1", d: "Tue", k: "Proof", hook: "I've designed 200+ LinkedIn banners. Here are 3 I'm proud of.", how: "10 slides: cover, three before and after pairs, what changed, the offer. $98, 5 a week, until Dec 31." },
-      { w: "Week 1", d: "Wed", k: "Teach", hook: "Prospects decide in seconds. Here's what your banner has to say.", how: "9 slides: who you help, what they get, proof, one action, two common mistakes, a good example, a checklist." },
-      { w: "Week 1", d: "Thu", k: "Trust", hook: "[Client] wrote this about a banner. It still makes my week.", how: "One image: their words beside their banner. Four short lines of your own under it." },
-      { w: "Week 1", d: "Fri", k: "Build log", hook: "For over 2 years I sold banners one DM at a time. This week I built a page that does it for me.", how: "A screenshot of your funnel and what you learned building it. End with a question about how they take orders." },
-      { w: "Week 2", d: "Tue", k: "Proof", hook: "Before: a stock photo. After: a banner that says what [Client] sells.", how: "One client, told slowly. The brief, the choices, the result." },
-      { w: "Week 2", d: "Wed", k: "Teach", hook: "The 2 places people look before they message you.", how: "Banner, then Featured. Why they should match. This one sells the $48 thumbnail." },
-      { w: "Week 2", d: "Thu", k: "Trust", hook: "What a financial advisor said after his new banner went live.", how: "A second review. Pick a finance client, since that's who your referrals know." },
-      { w: "Week 2", d: "Fri", k: "Build log", hook: "7 days with my own funnel. Here's what happened.", how: "Real numbers: orders, what broke, what you fixed. This is your first proof for Evo Funnels." }
+      { w: "Dec 1", d: "Tue", k: "Teach", hook: "Is your banner still selling last year's offer?", how: "The year-end refresh, told as a lesson. A 3-question check: who you help, what they get, your proof." },
+      { w: "Dec 3", d: "Thu", k: "Proof", hook: "3 banners I designed this year, before and after.", how: "Needs 3 okays from Monday's asks. Offer slide at the end: $98, 5 a week, until Dec 20." },
+      { w: "Dec 8", d: "Tue", k: "Teach", hook: "The 2 places people look before they message you.", how: "Banner, then Featured. Why they should match. Quietly sells the $48 thumbnail." },
+      { w: "Dec 10", d: "Thu", k: "Trust", hook: "What a client said after his new banner went live.", how: "One review, exact words, with their okay. Pick a finance client, since that's who your referrals know." },
+      { w: "Dec 15", d: "Tue", k: "Teach", hook: "5 profile fixes to make before January 1.", how: "The checklist people screenshot. No pitch in the caption." },
+      { w: "Dec 17", d: "Thu", k: "Proof", hook: "Before: a stock photo. After: a banner that says what they sell.", how: "One client, told slowly. The brief, the choices, the result. Offer slide: ends Sunday." },
+      { w: "Dec 18", d: "Fri", k: "Close", hook: "The year-end prices end Sunday.", how: "Short and honest. Today's prices, what they become on Dec 21, and the link." },
+      { w: "Dec 22", d: "Tue", k: "Build log", hook: "My year in LinkedIn banners.", how: "Real numbers only: clients, what you learned, what changes in 2027." }
     ],
     comments: "Comments are outreach that doesn't feel like outreach. 15 minutes a day on posts from past clients and people you'd like to work with."
   },
@@ -380,11 +459,11 @@ const PLAN = {
     title: "From banners to *funnels*",
     intro: "You don't announce Evo Funnels. You earn your way into it, one gate at a time.",
     stages: [
-      { when: "Nov 23 to 29", name: "Prove the machine", text: "Your funnel takes real orders. Every buyer hears the bridge question. US Thanksgiving is Thursday the 26th, so expect US replies to slow down.", gate: "3 or more orders through the funnel" },
-      { when: "Nov 30 to Dec 6", name: "Stack the proof", text: "Finish the 2024 wave, post your 7-day numbers, collect recommendations.", gate: "3 funnel conversations open" },
-      { when: "Dec 7 to 20", name: "First founding client", text: "Build the Evo Funnels page with an apply button. Sketch for the people who said yes. Intake form, then a call.", gate: "1 founding client has paid to start" },
-      { when: "Dec 21 to 31", name: "Close the year", text: "Last call on the banner promo, because the price really does go up. Deliver the first founding funnel.", gate: "Founding funnel live, review asked for" },
-      { when: "January 2027", name: "Raise and repeat", text: "New banner prices. Your first funnel case study goes on the Evo Funnels page.", gate: "2 founding spots left to fill" }
+      { when: "Nov 30 to Dec 6", name: "Open the promo", text: "Every warm contact hears the year-end offer. Every buyer hears the bridge question.", gate: "3 orders, or 10 real replies" },
+      { when: "Dec 7 to 13", name: "Stack the proof", text: "Finish the 2024 wave, post proof and a review, sketch for the people who said yes to the funnel note.", gate: "3 funnel conversations open" },
+      { when: "Dec 14 to 20", name: "First founding client", text: "Build the Evo Funnels page with an apply button. Intake form, then a call. The banner promo ends Sunday, Dec 20.", gate: "1 founding client has paid to start" },
+      { when: "Dec 21 to 31", name: "Close the year", text: "New banner prices start. Orders stay open over the holidays. Deliver every order and start the first founding funnel.", gate: "Founding funnel started, every order delivered" },
+      { when: "January 2027", name: "Repeat", text: "December's work becomes proof, and your first funnel case study goes on the Evo Funnels page.", gate: "2 founding spots left to fill" }
     ],
     ladderTitle: "The ladder",
     ladder: [
@@ -400,7 +479,7 @@ const PLAN = {
     short: [
       ["26", "past clients have spent $194 or more with you"],
       ["2", "more are flagged in your own notes: \"talk about web design\" and \"mid to large project potential\""],
-      ["10", "is the number to message on Friday"]
+      ["10", "is the number to message on Friday, Dec 4"]
     ],
     shortRule: "Pick the 10 who have a clear offer and post regularly. A funnel with no visitors does nothing, so their traffic matters more than their budget."
   },
@@ -408,16 +487,16 @@ const PLAN = {
   /* ---------- 8. scoreboard ---------- */
   score: {
     title: "Five numbers, *every night*",
-    intro: "Two minutes before you close the laptop. The first three are yours to control. The last two follow.",
+    intro: "Two minutes before you close the laptop, Nov 30 to Dec 31. The promo ends Dec 20, the month doesn't. The first three are yours to control. The last two follow.",
     items: [
-      { key: "msgs", label: "Messages sent", goal: 100 },
+      { key: "msgs", label: "Messages sent", goal: 170 },
       { key: "replies", label: "Replies", goal: 0 },
-      { key: "posts", label: "Posts", goal: 3 },
-      { key: "orders", label: "Orders", goal: 5 },
-      { key: "cash", label: "Cash in", goal: 700, money: true, step: 48 }
+      { key: "posts", label: "Posts", goal: 8 },
+      { key: "orders", label: "Orders", goal: 10 },
+      { key: "cash", label: "Cash in", goal: 1460, money: true, step: 48 }
     ],
     rate: "Reply rate",
-    reset: "Reset the week",
+    reset: "Reset the month",
     note: "These numbers save in this browser only. Say the word and I'll add a Sprint view to your Notion, so it lives where your clients do."
   },
 
@@ -429,12 +508,14 @@ const PLAN = {
       { n: "CLAUDE.md, version 2", d: "The home base, updated. Any new chat reads it and knows the offer, the sprint, your voice and the rules." },
       { n: "07 Transition roadmap", d: "This plan in plain text: the strategy, the week, the gates." },
       { n: "08 Content system", d: "The queue, the rhythm, slide outlines for your first 8 posts." },
-      { n: "09 Outreach playbook", d: "Every message, the waves, the reply signals, the Notion filters for each wave." }
+      { n: "09 Outreach playbook", d: "Every message, the waves, the reply signals, the Notion filters for each wave." },
+      { n: "Year-End Promo plan", d: "The campaign on one page: the shift, the phases, the December calendar, the site and DM changes." },
+      { n: "Evo Content kit", d: "How every post gets made: brand, voice, Notion and Drive, and the carousel builder." }
     ],
-    skillsTitle: "Three skills to save",
+    skillsTitle: "Your three skills",
     skills: [
       { n: "evo-day", d: "Say \"start my day.\" Claude gives you today's three blocks, with the messages and the post already drafted." },
-      { n: "evo-proof-post", d: "Hand over a finished project or a review. Get the post and the slide-by-slide words, in your voice." },
+      { n: "evo-content", d: "Say \"start Evo Content\". Idea to posted: hooks, the carousel, caption, comments, Notion and the Drive PDF." },
       { n: "evo-dm-desk", d: "Paste a reply or a screenshot. Get the signal, the answer and the next step." }
     ],
     stackTitle: "The $0 stack",
@@ -444,10 +525,10 @@ const PLAN = {
       ["PayPal.me", "Takes the payment. Fees come out of each order."],
       ["LinkedIn", "Featured link, native scheduling, DMs."],
       ["Figma and Photoshop", "Your carousels and your client work."],
-      ["Claude", "Drafts, builds, reviews. Sonnet for the daily work. Fable for Friday reviews and pricing."]
+      ["Claude", "Drafts, builds, reviews. Sonnet for the daily work. Opus for strategy, Friday reviews and pricing."]
     ],
     stackNote: "Netlify's limits differ on older accounts. We'll check which plan you're on when we deploy. A custom domain is optional, about $10 to $15 a year, and it can wait.",
-    cost: "Cost this week: $0"
+    cost: "Cost this month: $0"
   },
 
   /* ---------- 10. risks ---------- */
@@ -456,24 +537,29 @@ const PLAN = {
     items: [
       { r: "Replies are slow", s: "Under 1 in 10 by Wednesday night? Every message left opens with the question and drops the pitch. Move the 2024 wave up to Friday." },
       { r: "Orders bunch up", s: "The 5-slot cap. Order six gets next week's first slot, and can pay now to hold it." },
-      { r: "Permissions come late", s: "Go live with the samples you already send in DMs. Swap in before and afters as each okay arrives." },
-      { r: "Thanksgiving week goes quiet", s: "It's Thursday, Nov 26. Send everything by Wednesday the 25th and use the quiet days to deliver." },
-      { r: "A day slips", s: "Drop the optional post. Never drop Talk. Replies, deliveries, new messages, posts, in that order." },
-      { r: "$700 doesn't land in 7 days", s: "The list is 170 people deep and the promo runs to Dec 31. Week 2 runs the same loop on the 2024 clients." }
+      { r: "Permissions come late", s: "Post 003 becomes a teach post and the proof moves to post 007. Swap in before and afters as each okay arrives." },
+      { r: "The holidays go quiet", s: "US buyers slow down from about Dec 22. The promo ends on the 20th, so the push lands before the quiet, and the new prices carry the rest of the month." },
+      { r: "Orders over Christmas", s: "You're taking orders on the 25th. Keep the 5-slot cap anyway, so 48 hours stays true on the busiest days at church." },
+      { r: "Promo fatigue", s: "Teach posts stay pitch-free. Only proof and close posts carry the offer. One last call, never two." },
+      { r: "The $1 code gets shared", s: "It only takes a banner update to $1, and you check every payment against the order email anyway. If someone else uses it, the order is yours to accept or decline." }
     ]
   },
 
   /* ---------- 11. decisions ---------- */
   decide: {
-    title: "Six yes-or-no calls *I need from you*",
-    intro: "Each one is small. Together they unlock Monday.",
+    title: "Your calls, *answered*",
+    intro: "From your comments on Nov 30. The two marked to confirm are my reading of what you said.",
     items: [
-      { q: "5 order slots a week, shown on the page and said in messages?", why: "I guessed about 2 hours per banner. Tell me your real number and I'll set the cap from it." },
-      { q: "A free refresh or thumbnail as Adam's thank-you?", why: "Or name a different thank-you. It should cost you time, not cash." },
-      { q: "A tick box on the design form: \"Okay to show my before and after\"?", why: "Permission gets collected at order time, so every delivery can become a post." },
-      { q: "Turn off the line that promises an email \"in a few minutes\"?", why: "The auto-reply doesn't exist yet. The page shouldn't promise it." },
-      { q: "50% to start a founding funnel, 50% before launch?", why: "It makes the first step about $400 and brings cash in sooner." },
-      { q: "May I add a Sprint view to your Notion Client History?", why: "Three new fields: Wave, Last touched, Reply. Nothing gets deleted." }
+      { q: "Name: the Year-End Promo", why: "Yes." },
+      { q: "The one line: \"Start 2027 with a profile that helps you sell\"", why: "Locked. \"Helps\" keeps it honest, and the banner is not promised to do the selling." },
+      { q: "The promo ends Sunday, Dec 20, 11:59pm New York time", why: "To confirm. Your \"third week of December\". New York time because most clients are in the US." },
+      { q: "From Dec 21: $147 banner, $73 thumbnail and extra slides, $220 bundle", why: "To confirm the $73. Half of $147 is $73.50, rounded down like your $48 is today. The site switches on its own." },
+      { q: "No order-by date", why: "You take orders through Christmas, the 25th included." },
+      { q: "No days off in the plan", why: "Sundays stay rest and church." },
+      { q: "Same offer, no bonus", why: "Nothing changes on the invoice." },
+      { q: "No Campaign field in Notion for now", why: "Left out." },
+      { q: "Adam's thank-you: a $1 banner update with a code", why: "Yes, it's possible. Round 95 adds the code THANKYOUADAM to the order page. It sets one banner update to $1 and is only for Adam." },
+      { q: "No Sprint view in Notion Client History", why: "Left out. Log replies in each client's notes as before." }
     ]
   },
 
@@ -490,7 +576,7 @@ const PLAN = {
   }
 };
 
-var PEOPLE = {"ref":{"lead":"Monday. Referrers get the thank-you. Banner partners get the check-in, which is a different message.","groups":[{"label":"Referrers, 5 people","people":[{"n":"Adam Knorr","f":"Adam","s":"12 clients","h":"12 clients, 10 of them this year. This is the message as written."},{"n":"Matt Mosich","f":"Matt","s":"1 client","h":"Sent Max Gariano in October 2026. Add the client's name if it fits.","sub":[["Hey Adam!","Hey Matt!"],["12 of my clients came from you.","You sent a client my way in October."]]},{"n":"Shane Elwart","f":"Shane","s":"1 client","h":"Sent one client in January 2026. That client is on your skip list, so decide if a thank-you fits.","sub":[["Hey Adam!","Hey Shane!"],["12 of my clients came from you.","You sent a client my way in January."]]},{"n":"Jack Brouke","f":"Jack","s":"2 friends","h":"A client too. Sent 2 friends in May 2025.","sub":[["Hey Adam!","Hey Jack!"],["12 of my clients came from you.","You sent two friends my way in May 2025."]]},{"n":"Daniel Jacobs","f":"Daniel","s":"1 client","h":"A client too. Sent one in September 2024.","sub":[["Hey Adam!","Hey Daniel!"],["12 of my clients came from you.","You sent someone my way back in September 2024."]]}]},{"label":"Banner partners, 4 people. Partner check-in message.","body":"Hey [Name]! It's been a while. Hope things are good on your side.\n\nI'm taking banner work again through the end of the year, and I have a new order page that makes handing clients over easier: [link]\n\nIf you have anyone who needs a banner or thumbnails, I'd love to help again. Same care as before.","people":[{"n":"Hartley Swartz","f":"Hartley"},{"n":"Nicole Sifers","f":"Nicole","h":"Also listed as Ref. 008 in Client History. A banner partner, so the check-in fits."},{"n":"Craig Dewart","f":"Craig"},{"n":"Yonelly Gutierrez","f":"Yonelly"}]}]},"thumb":{"lead":"Tuesday. 22 clients from 2026 who have a banner and no thumbnail yet.","swap":true,"groups":[{"label":"","people":[{"n":"Gabriel Pardue","f":"Gabriel","mo":"August","yr":"2026","s":"Aug"},{"n":"Lisa Good","f":"Lisa","mo":"August","yr":"2026","s":"Aug"},{"n":"Vincent Petracco","f":"Vincent","mo":"August","yr":"2026","s":"Aug"},{"n":"Josh McGlothlin","f":"Josh","mo":"August","yr":"2026","s":"Aug"},{"n":"Curtis Tran","f":"Curtis","mo":"July","yr":"2026","s":"Jul"},{"n":"Sam Buchanan","f":"Sam","mo":"July","yr":"2026","s":"Jul"},{"n":"Anastasiia Leiman","f":"Anastasiia","mo":"June","yr":"2026","s":"Jun"},{"n":"Joe Moore","f":"Joe","mo":"June","yr":"2026","s":"Jun"},{"n":"Lukas Smith","f":"Lukas","mo":"June","yr":"2026","s":"Jun"},{"n":"Ariana Dae Love","f":"Ariana","mo":"April","yr":"2026","s":"Apr"},{"n":"Robert Joseph Sullivan","f":"Robert","mo":"April","yr":"2026","s":"Apr"},{"n":"Ashton Summers","f":"Ashton","mo":"March","yr":"2026","s":"Mar"},{"n":"Geri Datus-Ward","f":"Geri","mo":"February","yr":"2026","s":"Feb"},{"n":"Charles Ebipade Omajuwa","f":"Charles","mo":"February","yr":"2026","s":"Feb"},{"n":"Janette Castro","f":"Janette","mo":"February","yr":"2026","s":"Feb"},{"n":"Nick Valenti","f":"Nick","mo":"February","yr":"2026","s":"Feb"},{"n":"Aivaras Urbanavicius","f":"Aivaras","mo":"January","yr":"2026","s":"Jan"},{"n":"Kevin Travers","f":"Kevin","mo":"January","yr":"2026","s":"Jan"},{"n":"Tom O'Reilly","f":"Tom","mo":"January","yr":"2026","s":"Jan","h":"Got a thumbnail note in July. This is the shorter version.","body":"Hey [Name]! Justin here, following up on the thumbnail note I sent in July.\n\nI'll be upfront, this is a pitch. There's a new page with samples now, and thumbnails are $48 each until Dec 31: [link]\n\nIf it's not for you, no worries at all."},{"n":"Connor Rullo","f":"Connor","mo":"January","yr":"2026","s":"Jan","h":"Got a thumbnail note in July. This is the shorter version.","body":"Hey [Name]! Justin here, following up on the thumbnail note I sent in July.\n\nI'll be upfront, this is a pitch. There's a new page with samples now, and thumbnails are $48 each until Dec 31: [link]\n\nIf it's not for you, no worries at all."},{"n":"Jeffery Roth","f":"Jeffery","mo":"January","yr":"2026","s":"Jan","h":"Got a thumbnail note in July. This is the shorter version.","body":"Hey [Name]! Justin here, following up on the thumbnail note I sent in July.\n\nI'll be upfront, this is a pitch. There's a new page with samples now, and thumbnails are $48 each until Dec 31: [link]\n\nIf it's not for you, no worries at all."},{"n":"Sara Chaves","f":"Sara","mo":"January","yr":"2026","s":"Jan","h":"Got a thumbnail note in July. This is the shorter version.","body":"Hey [Name]! Justin here, following up on the thumbnail note I sent in July.\n\nI'll be upfront, this is a pitch. There's a new page with samples now, and thumbnails are $48 each until Dec 31: [link]\n\nIf it's not for you, no worries at all."}]}]},"refer":{"lead":"Tuesday. Clients who bought the full set. You ask them for an introduction.","swap":true,"groups":[{"label":"Banner and thumbnails, 6 people","people":[{"n":"Nadim Ahmed","f":"Nadim","mo":"February","yr":"2026","s":"Feb","h":"On Friday's funnel shortlist."},{"n":"Marc Daner","f":"Marc","mo":"January","yr":"2026","s":"Jan","h":"Marked Active. Check where the project stands first. On Friday's funnel shortlist."},{"n":"Rick Umbrio","f":"Rick","mo":"January","yr":"2026","s":"Jan","h":"On Friday's funnel shortlist."},{"n":"Patrick Mundlin","f":"Patrick","mo":"February","yr":"2026","s":"Feb"},{"n":"Frank Iozzo","f":"Frank","mo":"April","yr":"2026","s":"Apr"},{"n":"Justin Jenkins","f":"Justin","mo":"April","yr":"2026","s":"Apr"}]},{"label":"One more. Write him a custom line.","people":[{"n":"Preston Fortosis-Green","f":"Preston","mo":"June","yr":"2026","s":"Jun","h":"Bought profile optimization, not the banner set. This swaps in a line about the profile. Add your own line too. On Friday's funnel shortlist.","sub":[["since we did your banner and thumbnails","since we worked on your profile"]]}]}]},"question":{"lead":"This week's 60 from 2025, newest first. The 19 left from early 2025 wait for next week.","swap":true,"groups":[{"label":"Wednesday. July to December 2025, the first 30","people":[{"n":"Viki Vallance-Clark","f":"Viki","mo":"December","yr":"2025","s":"Dec","h":"On Friday's funnel shortlist."},{"n":"Frederick Jones","f":"Frederick","mo":"December","yr":"2025","s":"Dec"},{"n":"Candice Jackson Long","f":"Candice","mo":"December","yr":"2025","s":"Dec"},{"n":"Stephanie Coalson","f":"Stephanie","mo":"December","yr":"2025","s":"Dec"},{"n":"Dr. Michael Vlad","f":"Michael","mo":"December","yr":"2025","s":"Dec","h":"Listed as Dr. Say Michael or Dr. Vlad, whichever you used before."},{"n":"Marc Friedman","f":"Marc","mo":"December","yr":"2025","s":"Dec","h":"On Friday's funnel shortlist."},{"n":"Sheera Eby","f":"Sheera","mo":"December","yr":"2025","s":"Dec","h":"On Friday's funnel shortlist."},{"n":"Stuart Cohen","f":"Stuart","mo":"December","yr":"2025","s":"Dec"},{"n":"Angela Froning","f":"Angela","mo":"December","yr":"2025","s":"Dec"},{"n":"Matt Mike","f":"Matt","mo":"December","yr":"2025","s":"Dec"},{"n":"Aaron Coalson","f":"Aaron","mo":"November","yr":"2025","s":"Nov"},{"n":"Tom Cronin","f":"Tom","mo":"December","yr":"2025","s":"Dec"},{"n":"Joel Kleber","f":"Joel","mo":"November","yr":"2025","s":"Nov"},{"n":"Jacob Spotswood","f":"Jacob","mo":"November","yr":"2025","s":"Nov"},{"n":"Ernest Green","f":"Ernest","mo":"November","yr":"2025","s":"Nov"},{"n":"Alejandra Correal Londono","f":"Alejandra","mo":"October","yr":"2025","s":"Oct"},{"n":"Adrienne Grace","f":"Adrienne","mo":"October","yr":"2025","s":"Oct","h":"On Friday's funnel shortlist."},{"n":"Dan Hughes","f":"Dan","mo":"October","yr":"2025","s":"Oct"},{"n":"Elena Sakhnovich","f":"Elena","mo":"October","yr":"2025","s":"Oct"},{"n":"Ryan Redmond","f":"Ryan","mo":"October","yr":"2025","s":"Oct"},{"n":"Ankit Goel Ghimire","f":"Ankit","mo":"October","yr":"2025","s":"Oct"},{"n":"John E. Jones Jr.","f":"John","mo":"October","yr":"2025","s":"Oct"},{"n":"Alinnette Casiano","f":"Alinnette","mo":"September","yr":"2025","s":"Sep","h":"On Friday's funnel shortlist."},{"n":"Lani Shaw","f":"Lani","mo":"September","yr":"2025","s":"Sep"},{"n":"Matthias Sziraczki","f":"Matthias","mo":"September","yr":"2025","s":"Sep"},{"n":"Cameron Sullivan","f":"Cameron","mo":"September","yr":"2025","s":"Sep"},{"n":"Nick Russo","f":"Nick","mo":"August","yr":"2025","s":"Aug"},{"n":"Patrick Cornell","f":"Patrick","mo":"August","yr":"2025","s":"Aug"},{"n":"Anneke De Lendtdecker","f":"Anneke","mo":"August","yr":"2025","s":"Aug","h":"On Friday's funnel shortlist."},{"n":"Skyler Martin","f":"Skyler","mo":"August","yr":"2025","s":"Aug"}]},{"label":"Thursday. The last 7 of those, then the 23 newest from January to June 2025","people":[{"n":"Robert Moment","f":"Robert","mo":"August","yr":"2025","s":"Aug"},{"n":"April Hobbs","f":"April","mo":"July","yr":"2025","s":"Jul","h":"On Friday's funnel shortlist."},{"n":"Rodd Santomauro","f":"Rodd","mo":"July","yr":"2025","s":"Jul"},{"n":"Omar Arias-Gaguancela","f":"Omar","mo":"July","yr":"2025","s":"Jul"},{"n":"Dr. Adrienne Youdim","f":"Adrienne","mo":"July","yr":"2025","s":"Jul","h":"Listed as Dr. Say Adrienne or Dr. Youdim, whichever you used before."},{"n":"Eddie Saunders Jr.","f":"Eddie","mo":"July","yr":"2025","s":"Jul","h":"On Friday's funnel shortlist."},{"n":"Manuel Martinez","f":"Manuel","mo":"July","yr":"2025","s":"Jul","h":"On Friday's funnel shortlist."},{"n":"Alison Keutgen","f":"Alison","mo":"June","yr":"2025","s":"Jun"},{"n":"Simer Dhillon","f":"Simer","mo":"June","yr":"2025","s":"Jun"},{"n":"Raghav Balasubramanian","f":"Raghav","mo":"June","yr":"2025","s":"Jun"},{"n":"Richard Goold","f":"Richard","mo":"June","yr":"2025","s":"Jun"},{"n":"Dianna Moore","f":"Dianna","mo":"June","yr":"2025","s":"Jun"},{"n":"Katheline Jean-Pierre","f":"Katheline","mo":"June","yr":"2025","s":"Jun","h":"On Friday's funnel shortlist."},{"n":"Kumud Deepali Rudraraju","f":"Kumud","mo":"May","yr":"2025","s":"May","h":"On Friday's funnel shortlist."},{"n":"Jennifer Miles","f":"Jennifer","mo":"May","yr":"2025","s":"May"},{"n":"Stefan Averbach","f":"Stefan","mo":"May","yr":"2025","s":"May"},{"n":"Jasmine Panayides","f":"Jasmine","mo":"May","yr":"2025","s":"May"},{"n":"Chris Goldsmith","f":"Chris","mo":"May","yr":"2025","s":"May"},{"n":"Jack Brouke","f":"Jack","mo":"May","yr":"2025","s":"May","h":"Also a referrer. You thank him Monday."},{"n":"Justin Forrest","f":"Justin","mo":"April","yr":"2025","s":"Apr"},{"n":"Yedevzo Chitiga","f":"Yedevzo","mo":"April","yr":"2025","s":"Apr","h":"On Friday's funnel shortlist."},{"n":"Hung-Lin (Jimmy) Lai","f":"Jimmy","mo":"April","yr":"2025","s":"Apr","h":"On Friday's funnel shortlist."},{"n":"Parker Mayes","f":"Parker","mo":"April","yr":"2025","s":"Apr"},{"n":"Michael Carter Dmin","f":"Michael","mo":"April","yr":"2025","s":"Apr"},{"n":"Anthony Degli Obizzi Jr.","f":"Anthony","mo":"March","yr":"2025","s":"Mar"},{"n":"Aldis Ozols","f":"Aldis","mo":"March","yr":"2025","s":"Mar"},{"n":"Nicole Hoyle","f":"Nicole","mo":"February","yr":"2025","s":"Feb"},{"n":"LJ Walker Jr.","f":"LJ","mo":"February","yr":"2025","s":"Feb"},{"n":"Paula Sabrsula","f":"Paula","mo":"February","yr":"2025","s":"Feb"},{"n":"Justin Mink","f":"Justin","mo":"February","yr":"2025","s":"Feb","h":"On Friday's funnel shortlist."}]}]},"funnel":{"lead":"Friday. 28 on the shortlist. Pick the 10 who have a clear offer and post regularly. Their traffic matters more than their budget.","groups":[{"label":"26 who spent $194 or more, biggest first","people":[{"n":"Derek James","f":"Derek","s":"$3,250","h":"Jul 2024. Visual branding project."},{"n":"Marc Friedman","f":"Marc","s":"$968","h":"Dec 2025"},{"n":"Solenn de Kersauson","f":"Solenn","s":"$610","h":"Dec 2024"},{"n":"Brian Berkenstock","f":"Brian","s":"$549","h":"Jul 2024"},{"n":"Nadim Ahmed","f":"Nadim","s":"$487","h":"Feb 2026"},{"n":"Viki Vallance-Clark","f":"Viki","s":"$470","h":"Dec 2025"},{"n":"Jenny Stojkovic","f":"Jenny","s":"$438","h":"May 2025. Ref. client who came through a partner. The relationship is theirs, so check before you message."},{"n":"Kumud Deepali Rudraraju","f":"Kumud","s":"$350","h":"May 2025"},{"n":"April Hobbs","f":"April","s":"$298","h":"Jul 2025"},{"n":"Hung-Lin (Jimmy) Lai","f":"Jimmy","s":"$294","h":"Apr 2025"},{"n":"Sheera Eby","f":"Sheera","s":"$250","h":"Dec 2025"},{"n":"Adrienne Grace","f":"Adrienne","s":"$242","h":"Oct 2025"},{"n":"Katheline Jean-Pierre","f":"Katheline","s":"$242","h":"Jun 2025"},{"n":"Marc Daner","f":"Marc","s":"$242","h":"Jan 2026. Marked Active. Check where the project stands first."},{"n":"Dominic Imwalle","f":"Dominic","s":"$231","h":"Sep 2024"},{"n":"Justin Mink","f":"Justin","s":"$225","h":"Feb 2025"},{"n":"Christopher Angiolillo","f":"Christopher","s":"$208","h":"Oct 2024"},{"n":"Angela McKenna","f":"Angela","s":"$206","h":"Jan 2025"},{"n":"Christopher Sami","f":"Christopher","s":"$199","h":"Feb 2025"},{"n":"Anneke De Lendtdecker","f":"Anneke","s":"$196","h":"Aug 2025"},{"n":"Eddie Saunders Jr.","f":"Eddie","s":"$196","h":"Jul 2025"},{"n":"Yedevzo Chitiga","f":"Yedevzo","s":"$196","h":"Apr 2025"},{"n":"Alinnette Casiano","f":"Alinnette","s":"$194","h":"Sep 2025"},{"n":"Manuel Martinez","f":"Manuel","s":"$194","h":"Jul 2025"},{"n":"Rick Umbrio","f":"Rick","s":"$194","h":"Jan 2026"},{"n":"Preston Fortosis-Green","f":"Preston","s":"$194","h":"Jun 2026. Bought profile optimization, not a banner."}]},{"label":"Flagged in your own notes","people":[{"n":"Silvia Schweiger","f":"Silvia","s":"Sep 2024","h":"Your note: Talk about web design after the banner project."},{"n":"Markus Winkler","f":"Markus","s":"Sep 2024","h":"Your note: Mid to Large Project potential."}]}]}};
+var PEOPLE = {"ref":{"lead":"Monday. Referrers get the thank-you. Banner partners get the check-in, which is a different message.","groups":[{"label":"Referrers, 5 people","people":[{"n":"Adam Knorr","f":"Adam","s":"12 clients","h":"12 clients, 10 of them this year. His message has the $1 code, so send it once round 95 is live."},{"n":"Matt Mosich","f":"Matt","s":"1 client","h":"Sent Max Gariano in October 2026. Add the client's name if it fits.","sub":[["Hey Adam!","Hey Matt!"],["Your next banner update is $1. Use the code THANKYOUADAM on my new order page, and you'll be one of the first to try it.","Hope things are going well on your end."],["12 of my clients came from you.","You sent a client my way in October."]]},{"n":"Shane Elwart","f":"Shane","s":"1 client","h":"Sent one client in January 2026. That client is on your skip list, so decide if a thank-you fits.","sub":[["Hey Adam!","Hey Shane!"],["Your next banner update is $1. Use the code THANKYOUADAM on my new order page, and you'll be one of the first to try it.","Hope things are going well on your end."],["12 of my clients came from you.","You sent a client my way in January."]]},{"n":"Jack Brouke","f":"Jack","s":"2 friends","h":"A client too. Sent 2 friends in May 2025.","sub":[["Hey Adam!","Hey Jack!"],["Your next banner update is $1. Use the code THANKYOUADAM on my new order page, and you'll be one of the first to try it.","Hope things are going well on your end."],["12 of my clients came from you.","You sent two friends my way in May 2025."]]},{"n":"Daniel Jacobs","f":"Daniel","s":"1 client","h":"A client too. Sent one in September 2024.","sub":[["Hey Adam!","Hey Daniel!"],["Your next banner update is $1. Use the code THANKYOUADAM on my new order page, and you'll be one of the first to try it.","Hope things are going well on your end."],["12 of my clients came from you.","You sent someone my way back in September 2024."]]}]},{"label":"Banner partners, 4 people. Partner check-in message.","body":"Hey [Name]! It's been a while. Hope things are good on your side.\n\nI'm taking banner work again through the end of the year, and I have a new order page that makes handing clients over easier: evo-banners.netlify.app\n\nIf you have anyone who needs a banner or thumbnails, I'd love to help again. Same care as before.","people":[{"n":"Hartley Swartz","f":"Hartley"},{"n":"Nicole Sifers","f":"Nicole","h":"Also listed as Ref. 008 in Client History. A banner partner, so the check-in fits."},{"n":"Craig Dewart","f":"Craig"},{"n":"Yonelly Gutierrez","f":"Yonelly"}]}]},"thumb":{"lead":"Tuesday. 22 clients from 2026 who have a banner and no thumbnail yet.","swap":true,"groups":[{"label":"","people":[{"n":"Gabriel Pardue","f":"Gabriel","mo":"August","yr":"2026","s":"Aug"},{"n":"Lisa Good","f":"Lisa","mo":"August","yr":"2026","s":"Aug"},{"n":"Vincent Petracco","f":"Vincent","mo":"August","yr":"2026","s":"Aug"},{"n":"Josh McGlothlin","f":"Josh","mo":"August","yr":"2026","s":"Aug"},{"n":"Curtis Tran","f":"Curtis","mo":"July","yr":"2026","s":"Jul"},{"n":"Sam Buchanan","f":"Sam","mo":"July","yr":"2026","s":"Jul"},{"n":"Anastasiia Leiman","f":"Anastasiia","mo":"June","yr":"2026","s":"Jun"},{"n":"Joe Moore","f":"Joe","mo":"June","yr":"2026","s":"Jun"},{"n":"Lukas Smith","f":"Lukas","mo":"June","yr":"2026","s":"Jun"},{"n":"Ariana Dae Love","f":"Ariana","mo":"April","yr":"2026","s":"Apr"},{"n":"Robert Joseph Sullivan","f":"Robert","mo":"April","yr":"2026","s":"Apr"},{"n":"Ashton Summers","f":"Ashton","mo":"March","yr":"2026","s":"Mar"},{"n":"Geri Datus-Ward","f":"Geri","mo":"February","yr":"2026","s":"Feb"},{"n":"Charles Ebipade Omajuwa","f":"Charles","mo":"February","yr":"2026","s":"Feb"},{"n":"Janette Castro","f":"Janette","mo":"February","yr":"2026","s":"Feb"},{"n":"Nick Valenti","f":"Nick","mo":"February","yr":"2026","s":"Feb"},{"n":"Aivaras Urbanavicius","f":"Aivaras","mo":"January","yr":"2026","s":"Jan"},{"n":"Kevin Travers","f":"Kevin","mo":"January","yr":"2026","s":"Jan"},{"n":"Tom O'Reilly","f":"Tom","mo":"January","yr":"2026","s":"Jan","h":"Got a thumbnail note in July. This is the shorter version.","body":"Hey [Name]! Justin here, following up on the thumbnail note I sent in July.\n\nI'll be upfront, this is a pitch. There's a new page with samples now, and thumbnails are $48 each in my year-end promo, until Dec 20: evo-banners.netlify.app\n\nIf it's not for you, no worries at all."},{"n":"Connor Rullo","f":"Connor","mo":"January","yr":"2026","s":"Jan","h":"Got a thumbnail note in July. This is the shorter version.","body":"Hey [Name]! Justin here, following up on the thumbnail note I sent in July.\n\nI'll be upfront, this is a pitch. There's a new page with samples now, and thumbnails are $48 each in my year-end promo, until Dec 20: evo-banners.netlify.app\n\nIf it's not for you, no worries at all."},{"n":"Jeffery Roth","f":"Jeffery","mo":"January","yr":"2026","s":"Jan","h":"Got a thumbnail note in July. This is the shorter version.","body":"Hey [Name]! Justin here, following up on the thumbnail note I sent in July.\n\nI'll be upfront, this is a pitch. There's a new page with samples now, and thumbnails are $48 each in my year-end promo, until Dec 20: evo-banners.netlify.app\n\nIf it's not for you, no worries at all."},{"n":"Sara Chaves","f":"Sara","mo":"January","yr":"2026","s":"Jan","h":"Got a thumbnail note in July. This is the shorter version.","body":"Hey [Name]! Justin here, following up on the thumbnail note I sent in July.\n\nI'll be upfront, this is a pitch. There's a new page with samples now, and thumbnails are $48 each in my year-end promo, until Dec 20: evo-banners.netlify.app\n\nIf it's not for you, no worries at all."}]}]},"refer":{"lead":"Tuesday. Clients who bought the full set. You ask them for an introduction.","swap":true,"groups":[{"label":"Banner and thumbnails, 6 people","people":[{"n":"Nadim Ahmed","f":"Nadim","mo":"February","yr":"2026","s":"Feb","h":"On Friday's funnel shortlist."},{"n":"Marc Daner","f":"Marc","mo":"January","yr":"2026","s":"Jan","h":"Marked Active. Check where the project stands first. On Friday's funnel shortlist."},{"n":"Rick Umbrio","f":"Rick","mo":"January","yr":"2026","s":"Jan","h":"On Friday's funnel shortlist."},{"n":"Patrick Mundlin","f":"Patrick","mo":"February","yr":"2026","s":"Feb"},{"n":"Frank Iozzo","f":"Frank","mo":"April","yr":"2026","s":"Apr"},{"n":"Justin Jenkins","f":"Justin","mo":"April","yr":"2026","s":"Apr"}]},{"label":"One more. Write him a custom line.","people":[{"n":"Preston Fortosis-Green","f":"Preston","mo":"June","yr":"2026","s":"Jun","h":"Bought profile optimization, not the banner set. This swaps in a line about the profile. Add your own line too. On Friday's funnel shortlist.","sub":[["since we did your banner and thumbnails","since we worked on your profile"]]}]}]},"question":{"lead":"This week's 60 from 2025, newest first. The 19 left from early 2025 wait for next week.","swap":true,"groups":[{"label":"Wednesday. July to December 2025, the first 30","people":[{"n":"Viki Vallance-Clark","f":"Viki","mo":"December","yr":"2025","s":"Dec","h":"On Friday's funnel shortlist."},{"n":"Frederick Jones","f":"Frederick","mo":"December","yr":"2025","s":"Dec"},{"n":"Candice Jackson Long","f":"Candice","mo":"December","yr":"2025","s":"Dec"},{"n":"Stephanie Coalson","f":"Stephanie","mo":"December","yr":"2025","s":"Dec"},{"n":"Dr. Michael Vlad","f":"Michael","mo":"December","yr":"2025","s":"Dec","h":"Listed as Dr. Say Michael or Dr. Vlad, whichever you used before."},{"n":"Marc Friedman","f":"Marc","mo":"December","yr":"2025","s":"Dec","h":"On Friday's funnel shortlist."},{"n":"Sheera Eby","f":"Sheera","mo":"December","yr":"2025","s":"Dec","h":"On Friday's funnel shortlist."},{"n":"Stuart Cohen","f":"Stuart","mo":"December","yr":"2025","s":"Dec"},{"n":"Angela Froning","f":"Angela","mo":"December","yr":"2025","s":"Dec"},{"n":"Matt Mike","f":"Matt","mo":"December","yr":"2025","s":"Dec"},{"n":"Aaron Coalson","f":"Aaron","mo":"November","yr":"2025","s":"Nov"},{"n":"Tom Cronin","f":"Tom","mo":"December","yr":"2025","s":"Dec"},{"n":"Joel Kleber","f":"Joel","mo":"November","yr":"2025","s":"Nov"},{"n":"Jacob Spotswood","f":"Jacob","mo":"November","yr":"2025","s":"Nov"},{"n":"Ernest Green","f":"Ernest","mo":"November","yr":"2025","s":"Nov"},{"n":"Alejandra Correal Londono","f":"Alejandra","mo":"October","yr":"2025","s":"Oct"},{"n":"Adrienne Grace","f":"Adrienne","mo":"October","yr":"2025","s":"Oct","h":"On Friday's funnel shortlist."},{"n":"Dan Hughes","f":"Dan","mo":"October","yr":"2025","s":"Oct"},{"n":"Elena Sakhnovich","f":"Elena","mo":"October","yr":"2025","s":"Oct"},{"n":"Ryan Redmond","f":"Ryan","mo":"October","yr":"2025","s":"Oct"},{"n":"Ankit Goel Ghimire","f":"Ankit","mo":"October","yr":"2025","s":"Oct"},{"n":"John E. Jones Jr.","f":"John","mo":"October","yr":"2025","s":"Oct"},{"n":"Alinnette Casiano","f":"Alinnette","mo":"September","yr":"2025","s":"Sep","h":"On Friday's funnel shortlist."},{"n":"Lani Shaw","f":"Lani","mo":"September","yr":"2025","s":"Sep"},{"n":"Matthias Sziraczki","f":"Matthias","mo":"September","yr":"2025","s":"Sep"},{"n":"Cameron Sullivan","f":"Cameron","mo":"September","yr":"2025","s":"Sep"},{"n":"Nick Russo","f":"Nick","mo":"August","yr":"2025","s":"Aug"},{"n":"Patrick Cornell","f":"Patrick","mo":"August","yr":"2025","s":"Aug"},{"n":"Anneke De Lendtdecker","f":"Anneke","mo":"August","yr":"2025","s":"Aug","h":"On Friday's funnel shortlist."},{"n":"Skyler Martin","f":"Skyler","mo":"August","yr":"2025","s":"Aug"}]},{"label":"Thursday. The last 7 of those, then the 23 newest from January to June 2025","people":[{"n":"Robert Moment","f":"Robert","mo":"August","yr":"2025","s":"Aug"},{"n":"April Hobbs","f":"April","mo":"July","yr":"2025","s":"Jul","h":"On Friday's funnel shortlist."},{"n":"Rodd Santomauro","f":"Rodd","mo":"July","yr":"2025","s":"Jul"},{"n":"Omar Arias-Gaguancela","f":"Omar","mo":"July","yr":"2025","s":"Jul"},{"n":"Dr. Adrienne Youdim","f":"Adrienne","mo":"July","yr":"2025","s":"Jul","h":"Listed as Dr. Say Adrienne or Dr. Youdim, whichever you used before."},{"n":"Eddie Saunders Jr.","f":"Eddie","mo":"July","yr":"2025","s":"Jul","h":"On Friday's funnel shortlist."},{"n":"Manuel Martinez","f":"Manuel","mo":"July","yr":"2025","s":"Jul","h":"On Friday's funnel shortlist."},{"n":"Alison Keutgen","f":"Alison","mo":"June","yr":"2025","s":"Jun"},{"n":"Simer Dhillon","f":"Simer","mo":"June","yr":"2025","s":"Jun"},{"n":"Raghav Balasubramanian","f":"Raghav","mo":"June","yr":"2025","s":"Jun"},{"n":"Richard Goold","f":"Richard","mo":"June","yr":"2025","s":"Jun"},{"n":"Dianna Moore","f":"Dianna","mo":"June","yr":"2025","s":"Jun"},{"n":"Katheline Jean-Pierre","f":"Katheline","mo":"June","yr":"2025","s":"Jun","h":"On Friday's funnel shortlist."},{"n":"Kumud Deepali Rudraraju","f":"Kumud","mo":"May","yr":"2025","s":"May","h":"On Friday's funnel shortlist."},{"n":"Jennifer Miles","f":"Jennifer","mo":"May","yr":"2025","s":"May"},{"n":"Stefan Averbach","f":"Stefan","mo":"May","yr":"2025","s":"May"},{"n":"Jasmine Panayides","f":"Jasmine","mo":"May","yr":"2025","s":"May"},{"n":"Chris Goldsmith","f":"Chris","mo":"May","yr":"2025","s":"May"},{"n":"Jack Brouke","f":"Jack","mo":"May","yr":"2025","s":"May","h":"Also a referrer. You thank him Monday."},{"n":"Justin Forrest","f":"Justin","mo":"April","yr":"2025","s":"Apr"},{"n":"Yedevzo Chitiga","f":"Yedevzo","mo":"April","yr":"2025","s":"Apr","h":"On Friday's funnel shortlist."},{"n":"Hung-Lin (Jimmy) Lai","f":"Jimmy","mo":"April","yr":"2025","s":"Apr","h":"On Friday's funnel shortlist."},{"n":"Parker Mayes","f":"Parker","mo":"April","yr":"2025","s":"Apr"},{"n":"Michael Carter Dmin","f":"Michael","mo":"April","yr":"2025","s":"Apr"},{"n":"Anthony Degli Obizzi Jr.","f":"Anthony","mo":"March","yr":"2025","s":"Mar"},{"n":"Aldis Ozols","f":"Aldis","mo":"March","yr":"2025","s":"Mar"},{"n":"Nicole Hoyle","f":"Nicole","mo":"February","yr":"2025","s":"Feb"},{"n":"LJ Walker Jr.","f":"LJ","mo":"February","yr":"2025","s":"Feb"},{"n":"Paula Sabrsula","f":"Paula","mo":"February","yr":"2025","s":"Feb"},{"n":"Justin Mink","f":"Justin","mo":"February","yr":"2025","s":"Feb","h":"On Friday's funnel shortlist."}]}]},"funnel":{"lead":"Friday. 28 on the shortlist. Pick the 10 who have a clear offer and post regularly. Their traffic matters more than their budget.","groups":[{"label":"26 who spent $194 or more, biggest first","people":[{"n":"Derek James","f":"Derek","s":"$3,250","h":"Jul 2024. Visual branding project."},{"n":"Marc Friedman","f":"Marc","s":"$968","h":"Dec 2025"},{"n":"Solenn de Kersauson","f":"Solenn","s":"$610","h":"Dec 2024"},{"n":"Brian Berkenstock","f":"Brian","s":"$549","h":"Jul 2024"},{"n":"Nadim Ahmed","f":"Nadim","s":"$487","h":"Feb 2026"},{"n":"Viki Vallance-Clark","f":"Viki","s":"$470","h":"Dec 2025"},{"n":"Jenny Stojkovic","f":"Jenny","s":"$438","h":"May 2025. Ref. client who came through a partner. The relationship is theirs, so check before you message."},{"n":"Kumud Deepali Rudraraju","f":"Kumud","s":"$350","h":"May 2025"},{"n":"April Hobbs","f":"April","s":"$298","h":"Jul 2025"},{"n":"Hung-Lin (Jimmy) Lai","f":"Jimmy","s":"$294","h":"Apr 2025"},{"n":"Sheera Eby","f":"Sheera","s":"$250","h":"Dec 2025"},{"n":"Adrienne Grace","f":"Adrienne","s":"$242","h":"Oct 2025"},{"n":"Katheline Jean-Pierre","f":"Katheline","s":"$242","h":"Jun 2025"},{"n":"Marc Daner","f":"Marc","s":"$242","h":"Jan 2026. Marked Active. Check where the project stands first."},{"n":"Dominic Imwalle","f":"Dominic","s":"$231","h":"Sep 2024"},{"n":"Justin Mink","f":"Justin","s":"$225","h":"Feb 2025"},{"n":"Christopher Angiolillo","f":"Christopher","s":"$208","h":"Oct 2024"},{"n":"Angela McKenna","f":"Angela","s":"$206","h":"Jan 2025"},{"n":"Christopher Sami","f":"Christopher","s":"$199","h":"Feb 2025"},{"n":"Anneke De Lendtdecker","f":"Anneke","s":"$196","h":"Aug 2025"},{"n":"Eddie Saunders Jr.","f":"Eddie","s":"$196","h":"Jul 2025"},{"n":"Yedevzo Chitiga","f":"Yedevzo","s":"$196","h":"Apr 2025"},{"n":"Alinnette Casiano","f":"Alinnette","s":"$194","h":"Sep 2025"},{"n":"Manuel Martinez","f":"Manuel","s":"$194","h":"Jul 2025"},{"n":"Rick Umbrio","f":"Rick","s":"$194","h":"Jan 2026"},{"n":"Preston Fortosis-Green","f":"Preston","s":"$194","h":"Jun 2026. Bought profile optimization, not a banner."}]},{"label":"Flagged in your own notes","people":[{"n":"Silvia Schweiger","f":"Silvia","s":"Sep 2024","h":"Your note: Talk about web design after the banner project."},{"n":"Markus Winkler","f":"Markus","s":"Sep 2024","h":"Your note: Mid to Large Project potential."}]}]}};
 var PEOPLE_PUBLIC = true;
 
 /* look: ?look=light or ?look=dark wins, then the saved choice, then dark */
@@ -935,6 +1021,49 @@ footer p + p{margin-top:8px}
 .src span{color:var(--ink2)}
 
 /* ---------- tablet ---------- */
+
+/* ---------- 0. the year-end campaign ---------- */
+.yline{position:relative;overflow:hidden;padding:36px;border-color:color-mix(in srgb,var(--acc) 40%,transparent);background:radial-gradient(120% 140% at 100% 0,var(--glow-a),transparent 55%),var(--card)}
+.ybig{font-size:clamp(1.9rem,4vw,3.1rem);font-weight:500;letter-spacing:-.045em;line-height:1.08;margin:10px 0 22px;color:var(--ink);text-wrap:balance}
+.ybig .it{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em;background:linear-gradient(180deg,var(--ita),var(--itb));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;padding-right:.06em}
+.yline .tags{display:flex;flex-wrap:wrap;gap:8px}
+.tag.ykeep::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--acc);margin-right:8px;flex:none}
+.yphases{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.yph{display:flex;flex-direction:column;gap:10px;padding:24px;border-radius:22px;border-top:2px solid var(--line2)}
+.yph.now{border-top-color:var(--acc);border-color:color-mix(in srgb,var(--acc) 45%,transparent)}
+.yph .yn{font-family:var(--serif);font-style:italic;font-size:44px;line-height:.9;color:var(--acc)}
+.yph h3{font-size:1.4rem}
+.yph>p{font-size:15.5px;color:var(--ink2)}
+.yrows{display:grid;gap:8px;padding-top:4px}
+.yrows div{border-top:1px solid var(--line);padding-top:8px}
+.yrows dt{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--acct)}
+.yrows dd{font-size:14.5px;color:var(--mute)}
+.ycalnote{max-width:68ch;margin:-6px 0 16px}
+.ywk{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;margin-bottom:8px}
+.ywk span{font-size:13px;font-weight:600;color:var(--mute);text-align:center}
+.ycal{display:grid;grid-template-columns:repeat(7,1fr);gap:8px}
+.cday{min-height:104px;display:flex;flex-direction:column;gap:5px;padding:10px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.cdn{font-size:14.5px;font-weight:600;color:var(--ink2)}
+.cwd{display:none}
+.cdn em{font-style:normal;font-weight:600;color:var(--acct);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+.cday.today{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
+.cday.key{background:linear-gradient(180deg,color-mix(in srgb,var(--acc) 12%,var(--card)),var(--card));border-color:color-mix(in srgb,var(--acc) 45%,transparent)}
+.cday.off{opacity:.5}
+.cev{font-size:12px;line-height:1.3;border-radius:8px;padding:4px 7px}
+.c-m{background:color-mix(in srgb,var(--acc) 15%,transparent);color:var(--acct)}
+.c-p{background:color-mix(in srgb,var(--tan) 16%,transparent);color:var(--tan)}
+.c-k{background:var(--acc);color:#fff;font-weight:600}
+.c-r{background:color-mix(in srgb,var(--ink) 7%,transparent);color:var(--mute)}
+.ylegend{display:flex;flex-wrap:wrap;gap:18px;margin-top:14px;font-size:14px;color:var(--mute)}
+.ylegend i{display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:7px;vertical-align:-1px}
+.yassets{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.yassets .card{padding:22px;display:flex;flex-direction:column;gap:10px}
+.yah{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.yah h4{font-size:1.15rem;font-weight:600}
+.yassets p{font-size:15px;color:var(--mute)}
+.yassumed{margin-top:22px;max-width:80ch}
+.tag.k-close{color:#fff;background:var(--acc);border-color:var(--acc)}
+
 @media (max-width:1040px){
   .nav{display:none}
   .mode{margin-left:auto}
@@ -1026,6 +1155,18 @@ footer p + p{margin-top:8px}
   .pill::after{display:none}
   .pill,.orb,.slot,.slot .sk,.meter i{transition:none}
 }
+
+@media (max-width:1040px){ .yphases{grid-template-columns:repeat(2,1fr)} }
+@media (max-width:760px){
+  .ywk{display:none}
+  .ycal{grid-template-columns:repeat(2,1fr)}
+  .cday{min-height:0}
+  .cday.empty{display:none}
+  .cwd{display:inline;color:var(--mute);font-weight:500}
+  .yline{padding:26px}
+}
+@media (max-width:560px){ .yphases{grid-template-columns:1fr} }
+.ylegend i.c-m{background:var(--acct);opacity:.7}.ylegend i.c-p{background:var(--tan);opacity:.6}.ylegend i.c-r{background:var(--mute);opacity:.4}
 </style>
 <!-- Fonts, embedded so the page looks the same offline. These lines are long on purpose. -->
 <style id="fonts">
@@ -1185,7 +1326,7 @@ footer p + p{margin-top:8px}
   function sec(id, inner, cls) { return '<section class="sec ' + (cls || '') + '" id="' + id + '"><div class="wrap">' + inner + '</div></section>'; }
 
   /* ---------- top bar ---------- */
-  var NAV = [['numbers', 'Numbers'], ['strategy', 'Strategy'], ['week', 'The week'], ['messages', 'Messages'], ['content', 'Content'], ['bridge', 'Bridge'], ['kit', 'Kit']];
+  var NAV = [['campaign', 'Year-End'], ['numbers', 'Numbers'], ['strategy', 'Strategy'], ['week', 'The week'], ['messages', 'Messages'], ['content', 'Content'], ['bridge', 'Bridge'], ['kit', 'Kit']];
   $('#nav').innerHTML = NAV.map(function (n) { return '<a href="#' + n[0] + '">' + n[1] + '</a>'; }).join('');
   $$('.bar .orb').forEach(function (o) { o.innerHTML = CHEV; });
   $('#mode').addEventListener('click', function () {
@@ -1214,7 +1355,7 @@ footer p + p{margin-top:8px}
         '<p class="badge"><i></i><span>' + esc(H.badge) + '</span></p>' +
         '<h1 class="h1 grad">' + rich(H.h1) + '</h1>' +
         '<p class="lede">' + esc(H.lede) + '</p>' +
-        '<div class="ctas">' + pill(H.primary, '#week', 'pri') + pill(H.ghost, '#numbers', 'ghost') + '</div>' +
+        '<div class="ctas">' + pill(H.primary, '#week', 'pri') + pill(H.ghost, H.ghostHref || '#numbers', 'ghost') + '</div>' +
       '</div>' +
       '<div class="bridge" role="group" aria-label="The week, drawn as a bridge from Evo Banners to Evo Funnels">' +
         tower(H.left, 'l') +
@@ -1233,6 +1374,38 @@ footer p + p{margin-top:8px}
     '<div class="shift"><h2 class="h3x grad">' + rich(P.shift.title) + '</h2><div class="shiftrows">' +
     P.shift.rows.map(function (r, i) { return '<div class="shiftrow' + (i ? ' now' : '') + '"><span class="tag' + (i ? ' on' : '') + '">' + esc(r[0]) + '</span><p>' + esc(r[1]) + '</p></div>'; }).join('') +
     '</div><p class="fine">' + esc(P.shift.note) + '</p></div>', 'tight'));
+
+  /* ---------- 0. the year-end campaign ---------- */
+  (function () {
+    var Cp = P.campaign; if (!Cp) return;
+    var MON = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+    var start = new Date(Cp.calStart[0], Cp.calStart[1], Cp.calStart[2]), firstMonth = null, cells = '';
+    for (var i = 0; i < Cp.calDays; i++) {
+      var d = new Date(start); d.setDate(start.getDate() + i);
+      var k = (d.getMonth() + 1) + '-' + d.getDate(), ev = Cp.cal[k] || [];
+      if (firstMonth === null) firstMonth = d.getMonth();
+      var isToday = k === Cp.today, label = (d.getDate() === 1 || i === 0 ? MON[d.getMonth()] + ' ' : '') + d.getDate();
+      var cls = 'cday' + (Cp.keyDays.indexOf(k) > -1 ? ' key' : '') + (Cp.offDays.indexOf(k) > -1 ? ' off' : '') + (isToday ? ' today' : '') + (ev.length ? '' : ' empty');
+      cells += '<li class="' + cls + '"><span class="cdn"><span class="cwd">' + ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'][d.getDay()] + ' </span>' + esc(label) + (isToday ? ' <em>' + esc(Cp.todayWord) + '</em>' : '') + '</span>' +
+        ev.map(function (e) { return '<span class="cev c-' + e[0] + '">' + esc(e[1]) + '</span>'; }).join('') + '</li>';
+    }
+    out.push(sec('campaign', head(Cp.title, Cp.intro) +
+      '<div class="yline card"><p class="num">' + esc(Cp.lineLabel) + '</p><p class="ybig">' + rich(Cp.line) + '</p>' +
+        '<div class="tags">' + Cp.keep.map(function (x) { return '<span class="tag ykeep">' + esc(x) + '</span>'; }).join('') + '</div></div>' +
+      '<h3 class="subh">' + esc(Cp.phasesTitle) + '</h3><ol class="yphases">' + Cp.phases.map(function (ph) {
+        return '<li class="card yph' + (ph.now ? ' now' : '') + '"><span class="yn">' + esc(ph.n) + '</span><span class="num">' + esc(ph.when) + '</span><h3>' + esc(ph.name) + '</h3><p>' + esc(ph.text) + '</p>' +
+          '<dl class="yrows">' + ph.rows.map(function (r) { return '<div><dt>' + esc(r[0]) + '</dt><dd>' + esc(r[1]) + '</dd></div>'; }).join('') + '</dl>' +
+          '<p class="gate"><span class="tag' + (ph.now ? ' hot' : '') + '">Gate</span><span>' + esc(ph.gate) + '</span></p></li>';
+      }).join('') + '</ol>' +
+      '<h3 class="subh">' + esc(Cp.calTitle) + '</h3><p class="fine ycalnote">' + esc(Cp.calNote) + '</p>' +
+      '<div class="ycalwrap"><div class="ywk" aria-hidden="true"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span></div>' +
+      '<ol class="ycal" aria-label="' + esc(Cp.calTitle) + '">' + cells + '</ol></div>' +
+      '<div class="ylegend">' + Cp.legend.map(function (l) { return '<span><i class="c-' + l[0] + '"></i>' + esc(l[1]) + '</span>'; }).join('') + '</div>' +
+      '<h3 class="subh">' + esc(Cp.assetsTitle) + '</h3><ul class="yassets">' + Cp.assets.map(function (a) {
+        return '<li class="card"><div class="yah"><h4>' + esc(a.n) + '</h4><span class="tag ' + esc(a.c) + '">' + esc(a.s) + '</span></div><p>' + esc(a.d) + '</p></li>';
+      }).join('') + '</ul>' +
+      '<p class="claude yassumed"><i></i><span>' + esc(Cp.assumed) + '</span></p>'));
+  })();
 
   /* ---------- 1. numbers ---------- */
   (function () {
@@ -1288,7 +1461,7 @@ footer p + p{margin-top:8px}
     out.push(sec('math', head(M.title, M.line) +
       '<div class="slots" id="slots">' + slots + '</div>' +
       '<div class="mathgrid">' +
-        '<div class="card"><h3>Three ways to get there</h3><dl class="mix">' + M.mixes.map(function (m) { return '<div><dt>' + esc(m[0]) + '</dt><dd>' + esc(m[1]) + '</dd></div>'; }).join('') + '</dl></div>' +
+        '<div class="card"><h3>' + esc(M.mixTitle || 'Three ways to get there') + '</h3><dl class="mix">' + M.mixes.map(function (m) { return '<div><dt>' + esc(m[0]) + '</dt><dd>' + esc(m[1]) + '</dd></div>'; }).join('') + '</dl></div>' +
         '<div class="card"><h3>' + esc(M.needTitle) + '</h3><dl class="need">' + M.need.map(function (m) { return '<div><dt class="grad">' + esc(m[0]) + '</dt><dd>' + esc(m[1]) + '</dd></div>'; }).join('') + '</dl></div>' +
       '</div>' +
       '<div class="mathgrid two">' +
@@ -1301,7 +1474,7 @@ footer p + p{margin-top:8px}
   (function () {
     var W = P.week;
     var tabs = W.days.map(function (d, i) {
-      return '<button type="button" role="tab" class="dtab" id="tab-' + d.key + '" data-day="' + d.key + '" aria-controls="day-' + d.key + '" aria-selected="false" tabindex="-1"><b>' + esc(d.d) + '</b><span>' + esc(d.date.replace('Nov ', '')) + '</span></button>';
+      return '<button type="button" role="tab" class="dtab" id="tab-' + d.key + '" data-day="' + d.key + '" aria-controls="day-' + d.key + '" aria-selected="false" tabindex="-1"><b>' + esc(d.d) + '</b><span>' + esc(d.date.replace(/^[A-Za-z]+ /, '')) + '</span></button>';
     }).join('');
     var panels = W.days.map(function (d) {
       var total = d.blocks.reduce(function (a, b) { return a + b.min; }, 0);
